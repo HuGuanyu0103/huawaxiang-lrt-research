@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-91JWLNE8F9"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'UA-51704229-1');
+		gtag('config', 'G-91JWLNE8F9');
+	</script>
+	
+	
+													<title>Conservation of Beirut’s Urban Heritage Values Through the Historic Urban Landscape Approach | Article | Urban Planning</title>
+		<meta name="description" content="Conservation of Beirut’s Urban Heritage Values Through the Historic Urban Landscape Approach | Article | Urban Planning" />
+		<meta name="author" content="Ibtihal Y. El-Bastawissi, Rokia Raslan, Hiba Mohsen, Hoda Zeayter"/>
+		
+				<meta name="publish_date" property="og:publish_date" content="2022-02-23T00:00:00-0000"/>
+		<meta property="article:published_time" content="2022-02-23" />
+				<!-- Open Graph / Facebook -->
+		<meta property="og:title" content="Conservation of Beirut’s Urban Heritage Values Through the Historic Urban Landscape Approach | Article | Urban Planning"/>
+		<meta property="og:type" content="article" />
+		<meta property="og:image" content="https://www.cogitatiopress.com/ojs/public/journals/4/share_image_en_US_20250703144949.png"/>		<meta property="og:image:width" content="1066"/>
+		<meta property="og:image:height" content="557"/>
+		<meta property="og:url" content="https://www.cogitatiopress.com/urbanplanning/article/view/4762"/>
+		<!-- Twitter -->
+		<meta property="twitter:card" content="summary_large_image"/>
+		<meta property="twitter:url" content="https://www.cogitatiopress.com/urbanplanning/article/view/4762"/>
+		<meta property="twitter:title" content="Conservation of Beirut’s Urban Heritage Values Through the Historic Urban Landscape Approach | Article | Urban Planning">
+		<meta property="twitter:image" content="https://www.cogitatiopress.com/ojs/public/journals/4/share_image_en_US_20250703144949.png"/>		
+					<meta property="og:description" content="Ibtihal Y. El-Bastawissi, Rokia Raslan, Hiba Mohsen, Hoda Zeayter"/>
+			<meta property="twitter:description" content="Ibtihal Y. El-Bastawissi, Rokia Raslan, Hiba Mohsen, Hoda Zeayter"/>
+			<meta name="keywords" content="Beirut; collaborative tools; historic urban landscape; intangible heritage; tangible heritage; urban lab" />
+		
+		<link rel="schema.DC" href="https://purl.org/dc/elements/1.1/" />
+
+	<meta name="DC.Contributor.Sponsor" xml:lang="en" content=""/>
+	<meta name="DC.Creator.PersonalName" content="Ibtihal Y. El-Bastawissi"/>
+	<meta name="DC.Creator.PersonalName" content="Rokia Raslan"/>
+	<meta name="DC.Creator.PersonalName" content="Hiba Mohsen"/>
+	<meta name="DC.Creator.PersonalName" content="Hoda Zeayter"/>
+	<meta name="DC.Date.created" scheme="ISO8601" content="2022-02-23"/>
+	<meta name="DC.Date.dateSubmitted" scheme="ISO8601" content="2021-07-30"/>
+	<meta name="DC.Date.issued" scheme="ISO8601" content="2022-02-23"/>
+	<meta name="DC.Date.modified" scheme="ISO8601" content="2022-02-23"/>
+	<meta name="DC.Description" xml:lang="en" content="Cities are complex urban systems with dynamic transformations in their socio-economic and environmental dimensions. Several studies have shed light on the fragility of the urban heritage and the strategies of its conservation. The historic urban landscape (HUL) approach is a new framework adopted by UNESCO to deal with urban heritage. This article aims to apply the HUL approach to the rehabilitation and management of Beirut historic neighbourhoods impacted by the massive Beirut port explosion, focusing on Armenia Street in the Mar Mikhael neighbourhood as a case study. The application of the HUL framework allows for the re-evaluation of heritage not as an individual physical form but as an urban fabric interconnected to the city, inclusive of its cultural, social, architectural, and urban layers. The article investigates the application of the four tools identified within HUL recommendations—(1) regulatory systems, (2) community engagement, (3) planning, and (4) financial tools—by proposing implementation strategies in the assessment of urban heritage to mitigate major risks. The result reveals that cooperative efforts among private and public stakeholders can play a vital role in the development of Beirut heritage, acting as catalysts for urban heritage conservation. Strategies for establishing a new legislative framework that is focused on protecting Lebanese cultural heritage and ensuring sustainable adaptation planning are highlighted."/>
+	<meta name="DC.Format" scheme="IMT" content="application/pdf"/>
+	<meta name="DC.Identifier" content="4762"/>
+	<meta name="DC.Identifier.pageNumber" content="101-115"/>
+											
+					<meta name="DC.Identifier.DOI" content="10.17645/up.v7i1.4762"/>
+				<meta name="DC.Identifier.URI" content="https://www.cogitatiopress.com/urbanplanning/article/view/4762"/>
+	<meta name="DC.Language" scheme="ISO639-1" content="en"/>
+	<meta name="DC.Rights" content=" All manuscripts are published under a Creative Commons license: Attribution 4.0 International (CC-BY).  Authors retain the copyrights of their published works and allow others to share the work with an acknowledgement of the work&#039;s authorship and initial publication in this journal.  Authors are free to use, reuse and share their articles without any embargo period, provided that the journal is acknowledged as the original venue of publication. This freedom includes, for example, posting the article in an institutional repository or publishing it in a book.  Authors are also permitted and encouraged to post their work online (e.g., in institutional repositories or on their website) prior to, during, and after the submission process and publication of the article. "/>
+	<meta name="DC.Source" content="Urban Planning"/>
+	<meta name="DC.Source.ISSN" content="2183-7635"/>
+	<meta name="DC.Source.Issue" content="1"/>	<meta name="DC.Source.URI" content="https://www.cogitatiopress.com/urbanplanning"/>
+	<meta name="DC.Source.Volume" content="7"/>						<meta name="DC.Subject" xml:lang="en" content="Beirut"/>
+								<meta name="DC.Subject" xml:lang="en" content="collaborative tools"/>
+								<meta name="DC.Subject" xml:lang="en" content="historic urban landscape"/>
+								<meta name="DC.Subject" xml:lang="en" content="intangible heritage"/>
+								<meta name="DC.Subject" xml:lang="en" content="tangible heritage"/>
+								<meta name="DC.Subject" xml:lang="en" content="urban lab"/>
+				<meta name="DC.Title" content="Conservation of Beirut’s Urban Heritage Values Through the Historic Urban Landscape Approach"/>
+		<meta name="DC.Type" content="Text.Serial.Journal"/>
+	<meta name="DC.Type.articleType" content="Article"/>
+			<meta name="gs_meta_revision" content="1.1" />
+	<meta name="citation_journal_title" content="Urban Planning"/>
+	<meta name="citation_issn" content="2183-7635"/>
+        <meta name="citation_author" content="Ibtihal Y. El-Bastawissi"/>
+        <meta name="citation_author_institution" content="Faculty of Architecture—Design and Built Environment, Beirut Arab University, Lebanon"/>
+        <meta name="citation_author" content="Rokia Raslan"/>
+        <meta name="citation_author_institution" content="Institute for Environmental Design and Engineering, University College London, UK"/>
+        <meta name="citation_author" content="Hiba Mohsen"/>
+        <meta name="citation_author_institution" content="Faculty of Architecture—Design and Built Environment, Beirut Arab University, Lebanon"/>
+        <meta name="citation_author" content="Hoda Zeayter"/>
+        <meta name="citation_author_institution" content="Faculty of Architecture—Design and Built Environment, Beirut Arab University, Lebanon"/>
+<meta name="citation_title" content="Conservation of Beirut’s Urban Heritage Values Through the Historic Urban Landscape Approach"/>
+
+					<meta name="citation_publication_date" content="2022/02/23"/>
+	
+	<meta name="citation_volume" content="7"/>
+	<meta name="citation_issue" content="1"/>
+
+			<meta name="citation_firstpage" content="101"/>
+				<meta name="citation_lastpage" content="115"/>
+														<meta name="citation_doi" content="10.17645/up.v7i1.4762"/>
+				<meta name="citation_abstract_html_url" content="https://www.cogitatiopress.com/urbanplanning/article/view/4762"/>
+	<meta name="citation_language" content="en"/>
+						<meta name="citation_keywords" xml:lang="en" content="Beirut"/>
+								<meta name="citation_keywords" xml:lang="en" content="collaborative tools"/>
+								<meta name="citation_keywords" xml:lang="en" content="historic urban landscape"/>
+								<meta name="citation_keywords" xml:lang="en" content="intangible heritage"/>
+								<meta name="citation_keywords" xml:lang="en" content="tangible heritage"/>
+								<meta name="citation_keywords" xml:lang="en" content="urban lab"/>
+									<meta name="citation_pdf_url" content="https://www.cogitatiopress.com/urbanplanning/article/download/4762/2511"/>
+							
+    
+    <link rel="stylesheet" href="https://www.cogitatiopress.com/ojs/styles/articleView.css" type="text/css" />
+          <link rel="stylesheet" href="https://www.cogitatiopress.com/ojs/lib/pkp/styles/rtEmbedded.css" type="text/css" />
+      		<link rel="shortcut icon" href="https://www.cogitatiopress.com/img/favicon.png" type="image/png" />
+	<link rel="stylesheet" href="https://www.cogitatiopress.com/ojs/lib/pkp/styles/pkp.css" type="text/css" />
+	<link rel="stylesheet" href="https://www.cogitatiopress.com/ojs/lib/pkp/styles/common.css?v=1" type="text/css" />
+	<link rel="stylesheet" href="https://www.cogitatiopress.com/ojs/styles/common.css?v=32" type="text/css" />
+	
+	<!-- Base Jquery -->
+					<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js" type="text/javascript"></script>
+		<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" type="text/javascript"></script>
+	
+	
+	
+	
+			<link rel="stylesheet" href="https://www.cogitatiopress.com/ojs/plugins/themes/cogitatio/cogitatio.css?v=220" type="text/css" />
+			<link rel="stylesheet" href="https://www.cogitatiopress.com/ojs/plugins/generic/pln/css/pln.css" type="text/css" />
+			<link rel="stylesheet" href="https://www.cogitatiopress.com/ojs/plugins/blocks/popularArticles/css/popularArticles.css" type="text/css" />
+	
+	<!-- Default global locale keys for JavaScript -->
+	
+<script type="text/javascript">
+	jQuery.pkp = jQuery.pkp || { };
+	jQuery.pkp.locale = { };
+			
+				jQuery.pkp.locale.form_dataHasChanged = 'The data on this form has changed. Continue anyway?';
+	</script>
+	<!-- Compiled scripts -->
+			
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/lib/jquery/plugins/jquery.tag-it.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/lib/jquery/plugins/jquery.cookie.js"></script>
+
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/functions/fontController.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/functions/general.js?v=37"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/functions/jqueryValidatorI18n.js"></script>
+
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/classes/Helper.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/classes/ObjectProxy.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/classes/Handler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/classes/linkAction/LinkActionRequest.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/classes/features/Feature.js"></script>
+
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/controllers/SiteHandler.js"></script><!-- Included only for namespace definition -->
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/controllers/UrlInDivHandler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/controllers/AutocompleteHandler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/controllers/ExtrasOnDemandHandler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/controllers/form/FormHandler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/controllers/form/AjaxFormHandler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/controllers/form/ClientFormHandler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/controllers/grid/GridHandler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/controllers/linkAction/LinkActionHandler.js"></script>
+
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/js/pages/search/SearchFormHandler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/js/statistics/ReportGeneratorFormHandler.js"></script>
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/plugins/generic/lucene/js/LuceneAutocompleteHandler.js"></script>
+
+<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/lib/jquery/plugins/jquery.pkp.js"></script>	
+	<!-- Add javascript required for font sizer -->
+	<script type="text/javascript">
+		<!--
+		$(function(){
+			fontSize("#sizer", "body", 9, 16, 32, "/ojs"); // Initialize the font sizer
+		});
+		// -->
+	</script>
+
+	<!-- Form validation -->
+	<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/lib/pkp/js/lib/jquery/plugins/validate/jquery.validate.js"></script>
+	<script type="text/javascript">
+		<!--
+		// initialise plugins
+		
+		$(function(){
+			jqueryValidatorI18n("https://www.cogitatiopress.com/ojs", "en_US"); // include the appropriate validation localization
+			
+			$(".tagit").live('click', function() {
+				$(this).find('input').focus();
+			});
+		});
+
+		// -->
+		
+	</script>
+
+		
+	
+	
+	<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/js/relatedItems.js"></script>
+	<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/js/inlinePdf.js"></script>
+	<script type="text/javascript" src="https://www.cogitatiopress.com/ojs/js/pdfobject.js"></script>
+
+
+	<!--[if lte IE 8]>
+      <link href="/css/estilo.ie8.css" rel="stylesheet" type="text/css" />
+    <![endif]-->
+	<link href="/css/idangerous.swiper.css" rel="stylesheet" />
+</head>
+<body class="current_journal urbanplanning journal_4 article ">
+	
+	<div id="body">
+		<header class="header" id="header2">
+			
+							
+				<div class="logo"><a href="https://www.cogitatiopress.com/"><img src="/img/logo-cogitatio-2022-600px.png" alt="Cogitatio Logo"/></a></div>
+				<div class="social-icons">					
+					<span class="icon-linkedin" title="Linkedin">
+						<a href="https://www.linkedin.com/company/cogitatio-press" target="blank"><svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+					</span>					
+					<span class="icon-youtube" title="YouTube">
+						<a href="https://www.youtube.com/channel/UCBeNsKv4YKcE2R67gdx_7oQ/" target="blank"><svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 576 512"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg></a>
+					</span>
+				</div>						
+				<div class="title">
+					<h1><a href="/urbanplanning"> Urban Planning </a></h1>
+				</div>
+				<div class="title">
+					<h2>Open Access Journal</h2>
+					<h3>ISSN: 2183-7635</h3>				</div>
+				<div class="section" id="menu2">
+					   
+	<nav id="navbar">
+	<ul class="menu">
+				<li><a href="https://www.cogitatiopress.com/urbanplanning">Home</a></li>
+				
+		<li><a href="https://www.cogitatiopress.com/urbanplanning/about">About</a></li>
+				
+					<li><a href="https://www.cogitatiopress.com/urbanplanning/issue/archive">Archives</a></li>
+		
+				
+				
+
+									<li class="navItem" id="navItem-0"><a href="//www.cogitatiopress.com/urbanplanning/issue/futureissues">Future Issues</a></li>
+												<li class="navItem" id="navItem-1"><a href="//www.cogitatiopress.com/urbanplanning/about/institutionalmembership">Institutional Membership</a></li>
+												<li class="navItem" id="navItem-2"><a href="//www.cogitatiopress.com/urbanplanning/pages/view/forauthors">For Authors</a></li>
+												<li class="navItem" id="navItem-3"><a href="//www.cogitatiopress.com/urbanplanning/pages/view/forreviewers">For Reviewers</a></li>
+												<li class="navItem" id="navItem-4"><a href="//www.cogitatiopress.com/urbanplanning/about/editorialTeam">Editorial Board</a></li>
+												<li class="navItem" id="navItem-5"><a href="//www.cogitatiopress.com/urbanplanning/about/contact">Contacts</a></li>
+						</ul>
+</nav>
+	
+				</div>
+					  
+		</header>
+
+<!--<div id="body">-->
+		<div id="conteudo" class="section centrar">
+									<div id="sidebar">
+																<div id="rightSidebar">
+							<div class="block-buttons">
+								<a class="button" style="" href="/app/urbanplanning/abstracts" target="_blank">Submit Abstract</a>
+								<a class="button" href="https://www.cogitatiopress.com/urbanplanning/author/submit">Submit Article</a>
+							</div>
+														<div class="block" id="sidebarUser">
+			<span class="blockTitle">User</span>
+	
+						<form method="post" action="https://www.cogitatiopress.com/urbanplanning/login/signIn">
+				<table>
+					<tr>
+												<td><input type="text" id="sidebar-username" name="username" placeholder="Username or Email" value="" size="12" maxlength="100" class="textField" /></td>
+					</tr>
+					<tr>
+												<td><input type="password" id="sidebar-password" name="password" placeholder="Password" value="" size="12" class="textField" /></td>
+					</tr>
+				</table>
+				<table>
+					<tr>
+						<td><input type="checkbox" id="remember" name="remember" value="1" /> <label for="remember">Remember me</label></td>
+						<td><input type="submit" value="Login" class="button" /></td>
+					</tr>
+				</table>					
+				<table style="margin-top: 10px;">
+					<tr>
+						<td><a href="https://www.cogitatiopress.com/urbanplanning/user/register">Register</a></td>
+						<td style="text-align: right;"><a href="https://www.cogitatiopress.com/urbanplanning/login/lostPassword">Forgot password?</a></td>
+					</tr>
+				</table>
+			</form>
+			</div>
+
+<div class="block" id="sidebarRTArticleTools">
+
+	<span class="blockTitle">Article Tools</span>
+						<div class="articleToolItem">
+			<img src="https://www.cogitatiopress.com/ojs/plugins/blocks/readingTools/icons/citeArticle.png" class="articleToolIcon" alt=""/> <a href="javascript:openRTWindow('https://www.cogitatiopress.com/urbanplanning/rt/captureCite/4762/0');">How to cite item</a><br />
+		</div>
+							</div>
+<div class="block" id="sidebarNavigation">
+	<span class="blockTitle">Journal Content</span>
+
+	<form id="simpleSearchForm" action="https://www.cogitatiopress.com/urbanplanning/search/search">
+		<table id="simpleSearchInput">
+			<tr>
+				<td>
+													<label for="simpleQuery">Search <br />
+					<input type="text" id="simpleQuery" name="simpleQuery" size="15" maxlength="255" value="" class="textField" /></label>
+								</td>
+			</tr>
+			<tr>
+				<td><label for="searchField">
+				Search Scope
+				<br />
+				<select id="searchField" name="searchField" size="1" class="selectMenu">
+					<option label="All" value="query">All</option>
+<option label="Authors" value="authors">Authors</option>
+<option label="Title" value="title">Title</option>
+<option label="Abstract" value="abstract">Abstract</option>
+<option label="Keywords" value="indexTerms">Keywords</option>
+<option label="Affiliation" value="affiliation">Affiliation</option>
+
+				</select></label>
+				</td>
+			</tr>
+			<tr>
+				<td><input type="submit" value="Search" class="button" /></td>
+			</tr>
+		</table>
+	</form>
+<!--
+	<br />
+
+		<span class="blockSubtitle">Browse</span>
+	<ul>
+		<li><a href="https://www.cogitatiopress.com/urbanplanning/issue/archive">By Issue</a></li>
+		<li><a href="https://www.cogitatiopress.com/urbanplanning/search/authors">By Author</a></li>
+		<li><a href="https://www.cogitatiopress.com/urbanplanning/search/titles">By Title</a></li>
+		
+					<li><a href="https://www.cogitatiopress.com/index">Other Journals</a></li>
+						</ul>
+	  -->
+</div>
+  
+  
+<div class="block" id="indexMetrics" style="text-align: center; padding: 0; border: 0;">
+  <div style="background-color: var(--color-button-bg-main); color: #fff; border-radius: 10px 10px 0 0; padding: 10px; text-transform: uppercase; font-size: 13px; font-weight: 600; line-height: 1.8;">
+    <div>Journal Citation Reports</div>
+  </div>
+  <div style="border: 3px solid var(--color-button-bg-main); padding: 10px; border-top: 0; border-bottom: 0; font-size: 16px; text-transform: uppercase;">
+    <div>2025</div>
+    <div>Impact Factor</div>
+    <div style="font-size: 20px; font-weight: 900;">1.7</div>
+  </div>
+  <div style="background-color: var(--color-button-bg-main); color: #fff; border-radius: 0 0 10px 10px; padding: 5px; text-transform: uppercase; font-size: 13px; font-weight: 100; line-height: 1.8;">&copy; Clarivate Analytics</div>
+</div>
+<div class="block custom" id="customblock-CiteScore">
+	<p><a target="_blank" href="https://www.scopus.com/sourceid/21100856191"><img src="/public/site/images/gonperes/CiteScore2025_Urban_Planning.png" alt="CiteScore 2024 Urban Planning" /></a></p>
+</div>	<div class="block custom" id="customblock-Metrics">
+	<p><span style="margin-top: -10px;" class="blockTitle">SCImago Journal &amp; Country Rank</span></p>
+<p><a title="SCImago Journal &amp; Country Rank" href="https://www.scimagojr.com/journalsearch.php?q=21100856191&amp;tip=sid&amp;exact=no"><img src="https://www.scimagojr.com/journal_img.php?id=21100856191" alt="SCImago Journal &amp; Country Rank" border="0" /></a></p>
+</div>	<div class="block custom" id="customblock-DOAJ_Seal">
+	<div style="text-align: center;"><a href="https://doaj.org/toc/2183-7635" title="Indexed by DOAJ" target="_blank"><img src="/public/site/images/gonperes/doaj-logo.png" alt="Indexed by DOAJ" /></a></div>
+</div>	<div class="block" id="sidebarPopularArticles">
+	<span class="blockTitle">Most Viewed Articles</span>
+			<a href="https://www.cogitatiopress.com/urbanplanning/article/view/931" title="Mobility as a Service: A Critical Review of Definitions, Assessments of Schemes, and Key Challenges">Mobility as a Service: A Critical Review of Definitions, Assessments of Schemes, and Key Challenges</a>
+	<strong>Views: 89408</strong><br /><br />
+			<a href="https://www.cogitatiopress.com/urbanplanning/article/view/1218" title="Carbon Footprint Planning: Quantifying Local and State Mitigation Opportunities for 700 California Cities">Carbon Footprint Planning: Quantifying Local and State Mitigation Opportunities for 700...</a>
+	<strong>Views: 58138</strong><br /><br />
+			<a href="https://www.cogitatiopress.com/urbanplanning/article/view/6129" title="Green Gentrification, Social Justice, and Climate Change in the Literature: Conceptual Origins and Future Directions">Green Gentrification, Social Justice, and Climate Change in the Literature: Conceptual Origins...</a>
+	<strong>Views: 50293</strong><br /><br />
+			<a href="https://www.cogitatiopress.com/urbanplanning/article/view/2004" title="Strengthening Community Sense of Place through Placemaking">Strengthening Community Sense of Place through Placemaking</a>
+	<strong>Views: 36896</strong><br /><br />
+			<a href="https://www.cogitatiopress.com/urbanplanning/article/view/6411" title="Planning the Smart City With Young People: Teenagers’ Perceptions, Values and Visions of Smartness">Planning the Smart City With Young People: Teenagers’ Perceptions, Values and Visions of Smartness</a>
+	<strong>Views: 31994</strong><br /><br />
+	</div>							
+						</div>
+									</div>
+					
+					<div id="main">
+				
+					 		
+	 <div id="breadcrumb">
+		<a href="https://www.cogitatiopress.com/urbanplanning" target="_parent">Home</a> &gt;
+					<a style="display:inline" href="https://www.cogitatiopress.com/urbanplanning/issue/view/258" target="_parent">Vol 7, No 1 (2022): Urbanisation, Crisis, and Resilience: The Multiple Dimensions of Urban Transformation in Beirut, Lebanon</a>  			</div>
+		
+		
+				
+		<div id="content">
+
+
+
+	<div id="topBar">
+						
+			</div>
+		
+	<div class="article_section_access">
+	Article | <span title="You have free access to this content (Open Access)" style="background: transparent url(https://www.cogitatiopress.com/ojs/plugins/themes/cogitatio/1498764354_icon-116-lock-openmore.png) scroll no-repeat left center; padding:2px 0px 0px 20px;"></span> Open Access
+		</div>
+	<h1 class="article_title">Conservation of Beirut’s Urban Heritage Values Through the Historic Urban Landscape Approach</h1>
+	    <ul class="article_authors">
+              <li>
+          <span class="name">
+            Ibtihal Y. El-Bastawissi
+          </span>
+                      <span class="affiliation">
+              Faculty of Architecture—Design and Built Environment, Beirut Arab University, Lebanon
+            </span>
+                  </li>
+              <li>
+          <span class="name">
+            Rokia Raslan
+          </span>
+                      <span class="affiliation">
+              Institute for Environmental Design and Engineering, University College London, UK
+            </span>
+                  </li>
+              <li>
+          <span class="name">
+            Hiba Mohsen
+          </span>
+                      <span class="affiliation">
+              Faculty of Architecture—Design and Built Environment, Beirut Arab University, Lebanon
+            </span>
+                  </li>
+              <li>
+          <span class="name">
+            Hoda Zeayter
+          </span>
+                      <span class="affiliation">
+              Faculty of Architecture—Design and Built Environment, Beirut Arab University, Lebanon
+            </span>
+                  </li>
+          </ul>
+  	
+	
+					
+			<div class="article_buttons" style="margin-right: 15px;">
+		<span class="articlePageSectionTitle">Full Text&nbsp;&nbsp;</span>
+                        <a class="button downloadButton" style="width:auto; padding-left:10px; padding-right:10px;" href="https://www.cogitatiopress.com/urbanplanning/article/view/4762/2511" class="file" target="_parent">PDF (free download)</a>
+                                			</div>
+	  
+			<table class="table table-condensed table_margin_bottom_0" style="display:inline; vertical-align:top;">
+	<tbody>
+		<tr>
+			<td>
+				<span title="6314 abstract views">Views:</span>
+			</td>
+			<td>
+				<span class="badge">6314</span>
+				<!--<span class="glyphicon glyphicon-eye-open">										
+				<img src="/img/view.png" />
+				</span>-->
+			</td>
+			<td>|</td>
+			<td>
+				<span title="4396 PDF downloads">Downloads:</span>
+			</td>
+			<td>
+				<span class="badge">4396</span>
+				<!--<span class="glyphicon glyphicon-pdf">
+					<img src="/img/pdf.png" />
+				</span>-->
+			</td>
+		</tr>
+	</tbody>
+</table>		
+			<div class="share_container">
+		<div class="sharethis-inline-share-buttons" data-image="https://www.cogitatiopress.com/img/2023/share_UP_2023.png"></div>
+	</div>
+  <script defer type="text/javascript" src="/ojs/js/sharethis.js#property=64833f1d8bdd800012e15fbf&product=inline-share-buttons&source=platform"></script>
+	  	
+  
+  <br/>
+  <br/>
+			<div class="articlePageSectionText"><span class="articlePageSectionTitle">Abstract:&nbsp;&nbsp;</span>Cities are complex urban systems with dynamic transformations in their socio-economic and environmental dimensions. Several studies have shed light on the fragility of the urban heritage and the strategies of its conservation. The historic urban landscape (HUL) approach is a new framework adopted by UNESCO to deal with urban heritage. This article aims to apply the HUL approach to the rehabilitation and management of Beirut historic neighbourhoods impacted by the massive Beirut port explosion, focusing on Armenia Street in the Mar Mikhael neighbourhood as a case study. The application of the HUL framework allows for the re-evaluation of heritage not as an individual physical form but as an urban fabric interconnected to the city, inclusive of its cultural, social, architectural, and urban layers. The article investigates the application of the four tools identified within HUL recommendations—(1) regulatory systems, (2) community engagement, (3) planning, and (4) financial tools—by proposing implementation strategies in the assessment of urban heritage to mitigate major risks. The result reveals that cooperative efforts among private and public stakeholders can play a vital role in the development of Beirut heritage, acting as catalysts for urban heritage conservation. Strategies for establishing a new legislative framework that is focused on protecting Lebanese cultural heritage and ensuring sustainable adaptation planning are highlighted.</div>
+    <br />
+	
+	    <div class="articlePageSectionText"><span class="articlePageSectionTitle">Keywords:&nbsp;&nbsp;</span>Beirut; collaborative tools; historic urban landscape; intangible heritage; tangible heritage; urban lab</div>
+    <br />
+	  
+  
+			<div class="articlePageSectionText"><span class="articlePageSectionTitle">Published:&nbsp;&nbsp;</span>
+			 <time datetime="2022-02-23">23 February 2022</time> 			</div>
+		<br />
+	  
+  
+								<div><span class="articlePageSectionTitle">DOI</span>: <a id="pub-id::doi" href="https://doi.org/10.17645/up.v7i1.4762">https://doi.org/10.17645/up.v7i1.4762</a></div><br/>
+	
+<!-- crossref::registeredDoi: 10.17645/up.v7i1.4762 -->
+	
+			<div class="articlePageSectionText"><span class="articlePageSectionTitle">Issue:&nbsp;&nbsp;</span>
+			<a style="display:inline" href="https://www.cogitatiopress.com/urbanplanning/issue/view/258" target="_parent">Vol 7, No 1 (2022): Urbanisation, Crisis, and Resilience: The Multiple Dimensions of Urban Transformation in Beirut, Lebanon</a> 		</div>
+		<br />
+		
+ 	
+
+	
+
+
+<br />
+<p style="font-size:12px;">
+	© Ibtihal Y. El-Bastawissi, Rokia Raslan, Hiba Mohsen, Hoda Zeayter. This is an open access article distributed under the terms of the Creative Commons Attribution 4.0 license (http://creativecommons.org/licenses/by/4.0), which permits any use, distribution, and reproduction of the work without further permission provided the original author(s) and source are credited.
+</p>
+
+	
+
+
+
+
+</div><!-- content -->
+</div><!-- main -->
+</div><!-- body -->
+
+
+</div>
+<div class="footer">
+	<p>Journals: <a href="/mediaandcommunication" target="_blank">Media and Communication</a> | <a href="/oceanandsociety" target="_blank">Ocean and Society</a> | <a href="/politicsandgovernance" target="_blank">Politics and Governance</a> | <a href="/socialinclusion" target="_blank">Social Inclusion</a> | <a href="/urbanplanning" target="_blank">Urban Planning</a></p>
+	<p>&copy; Cogitatio Press (Lisbon, Portugal) unless otherwise stated | <a href="https://www.cogitatiopress.com/urbanplanning/about/privacyPolicy"">Privacy Policy</a> | <a href="/">Homepage</a> </p>
+</div>
+
+<div id="ajax-console">
+  <span class="close">&times;</span>
+  <div id="ajax-console-output"></div>
+</div>
+
+</body>
+</html>

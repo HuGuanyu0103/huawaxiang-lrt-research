@@ -1,0 +1,525 @@
+{
+  "文献总数": 63,
+  "有效PDF": 38,
+  "未直接取得PDF": 25,
+  "PDF目录": "pdf_final",
+  "索引": "外网文献最终索引.csv",
+  "说明文件": "外网文献下载与摘要记录.md",
+  "文件": [
+    {
+      "文件": "pdf/02_10.17645_up.v7i1.4762.pdf",
+      "字节数": 32651,
+      "SHA256": "ef44930c6107e5476fbef4f79171d61161b58a888352dc7460432a25ab2c2581"
+    },
+    {
+      "文件": "pdf/03_10.51347_jum.v13i1.4512.pdf",
+      "字节数": 98517,
+      "SHA256": "10151dd21a230981284210b72ef64c72848120b33b4897aa0ca8e179ddcdf011"
+    },
+    {
+      "文件": "pdf/04_10.3390_su13105547.pdf",
+      "字节数": 219170,
+      "SHA256": "3d5a60b8200d4678d9bea7446a0578ef8f02206c04bee593a4dc12dc9a40156d"
+    },
+    {
+      "文件": "pdf/05_10.3390_land12051020.pdf",
+      "字节数": 407647,
+      "SHA256": "f29716c52a12c9b412d83f295c2d537985dd5cab42d92df7f758f340397a8c47"
+    },
+    {
+      "文件": "pdf/06_10.3390_su12041363.pdf",
+      "字节数": 2932718,
+      "SHA256": "c51b14d2d15d40e6182261d2f3535c66a962e6899e29cd5acb39df9fced0b79b"
+    },
+    {
+      "文件": "pdf/07_10.3390_land11050600.pdf",
+      "字节数": 146,
+      "SHA256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0"
+    },
+    {
+      "文件": "pdf/08_10.3390_land13081189.pdf",
+      "字节数": 2883494,
+      "SHA256": "e271e347c81b0e92964eceed0a94fa9420e747554fb2e8aaf8adf9994450f342"
+    },
+    {
+      "文件": "pdf/09_10.3390_land13091396.pdf",
+      "字节数": 1170234,
+      "SHA256": "26b4e895168ffc6bcb223c7a9170159ff30069565a95e8c0b999d548be336243"
+    },
+    {
+      "文件": "pdf/10_10.3390_land10060547.pdf",
+      "字节数": 2148424,
+      "SHA256": "f75ac060928518f2821438b3647c19b1e7fd0b8c57f4006ef617e91b6b60231f"
+    },
+    {
+      "文件": "pdf/11_10.3390_buildings13071582.pdf",
+      "字节数": 2932682,
+      "SHA256": "75e054be84fbf4cc2f92ae19d4dce6a1c77558ce2e01ebb82d29dbda0cfc798e"
+    },
+    {
+      "文件": "pdf/12_10.3390_buildings16142775.pdf",
+      "字节数": 2932718,
+      "SHA256": "01229f23426d7ca3c88131986cdcd7270c96255cdc065b71588df95cc68701e2"
+    },
+    {
+      "文件": "pdf/13_10.5194_isprs-archives-XLII-2-W11-1151-2019.pdf",
+      "字节数": 1428314,
+      "SHA256": "beee6d42b89e26989a6448f84ea870ff8ad2a70bba109d3397183f468311513c"
+    },
+    {
+      "文件": "pdf/14_10.23969_sampurasun.v1i1.26.pdf",
+      "字节数": 548388,
+      "SHA256": "88bd31d7ade890b35536b711ff32fcc0e361f57e2513e56983d1bc79e7a0657c"
+    },
+    {
+      "文件": "pdf/15_10.1080_13527258.2021.1993310.pdf",
+      "字节数": 432270,
+      "SHA256": "66f3305d4a912e2a459bd852db7e9ff254121ea105df3eed48ecf4a68de7a750"
+    },
+    {
+      "文件": "pdf/16_10.1080_01426397.2016.1156066.pdf",
+      "字节数": 211870,
+      "SHA256": "a52146d656d486bc9db39a42766db92f2f49784a89221f5d90fd8714bd8ca13c"
+    },
+    {
+      "文件": "pdf/17_10.1186_s43238-025-00206-y.pdf",
+      "字节数": 1502878,
+      "SHA256": "f3203b5b5d6a85426625c6fb5fa517314c78ce3891a95673cd7b60c750d20d78"
+    },
+    {
+      "文件": "pdf/18_10.1080_13527258.2016.1171247.pdf",
+      "字节数": 345564,
+      "SHA256": "f571a4b62fff5a444b001c87cf9c3e9be0bdc5973f76645854f2c8d90b7cbb9a"
+    },
+    {
+      "文件": "pdf/19_10.1016_j.culher.2020.08.002.pdf",
+      "字节数": 248,
+      "SHA256": "4681fa6e4303ecc351521fa1c7c836c9f3d6774b11725d39885ec3bf8ff16561"
+    },
+    {
+      "文件": "pdf/20_10.1016_j.landurbplan.2019.02.019.pdf",
+      "字节数": 375898,
+      "SHA256": "cd614911c6d08e98401052903a07a0ea792c4b194f337a4eac0cdc08c8fcc191"
+    },
+    {
+      "文件": "pdf/21_10.68238_741941.pdf",
+      "字节数": 5564,
+      "SHA256": "dae2e9b56c56bf18c3e1f1b67cb4d2bd4dcacca3383dd0d55ed70662afdc0997"
+    },
+    {
+      "文件": "pdf/22_10.36922_jcau026240040.pdf",
+      "字节数": 4110715,
+      "SHA256": "dfcb46fd18ec3179472e7325fc6ecfb7b9f078fee1c2c148c0cb3110ba12268d"
+    },
+    {
+      "文件": "pdf/23_10.6007_ijarbss_v14-i8_22531.pdf",
+      "字节数": 421649,
+      "SHA256": "3d9c820ae532ec168840369920fcc490c559956c947a9f2a1cd032d746044e50"
+    },
+    {
+      "文件": "pdf/24_10.4995_heritage2025.2025.19262.pdf",
+      "字节数": 356352,
+      "SHA256": "9f7f2d09e3775c0e589c8ddef9667f3e71e87d9cc8384318d14ad3a21fb313a7"
+    },
+    {
+      "文件": "pdf/26_10.5204_jps.v2i1.49.pdf",
+      "字节数": 179532,
+      "SHA256": "e17dfad076d3c4bbd4cfdc0cd344f6b1b38246945086d1b185e46317b0ae8948"
+    },
+    {
+      "文件": "pdf_final/02_10.17645_up.v7i1.4762.pdf",
+      "字节数": 32651,
+      "SHA256": "704ce0444776b85112963e8962dbba47d01e5f6eda20b784cab3decd3be257db"
+    },
+    {
+      "文件": "pdf_final/03_10.51347_jum.v13i1.4512.pdf",
+      "字节数": 98517,
+      "SHA256": "10151dd21a230981284210b72ef64c72848120b33b4897aa0ca8e179ddcdf011"
+    },
+    {
+      "文件": "pdf_final/04_10.3390_su13105547.pdf",
+      "字节数": 219170,
+      "SHA256": "5517e271aa6baddd92ef0bf9d7b8f2b0b0bc0332f18f82148a8ad39fb7e6de4b"
+    },
+    {
+      "文件": "pdf_final/05_10.3390_land12051020.pdf",
+      "字节数": 407647,
+      "SHA256": "caacf59a18095af2502953b74656292227e949acc729bf8712f831bd0183074c"
+    },
+    {
+      "文件": "pdf_final/12_10.23969_sampurasun.v1i1.26.pdf",
+      "字节数": 548388,
+      "SHA256": "88bd31d7ade890b35536b711ff32fcc0e361f57e2513e56983d1bc79e7a0657c"
+    },
+    {
+      "文件": "pdf_final/13_10.1080_13527258.2021.1993310.pdf",
+      "字节数": 432270,
+      "SHA256": "66f3305d4a912e2a459bd852db7e9ff254121ea105df3eed48ecf4a68de7a750"
+    },
+    {
+      "文件": "pdf_final/14_10.1080_01426397.2016.1156066.pdf",
+      "字节数": 211870,
+      "SHA256": "a52146d656d486bc9db39a42766db92f2f49784a89221f5d90fd8714bd8ca13c"
+    },
+    {
+      "文件": "pdf_final/15_10.1186_s43238-025-00206-y.pdf",
+      "字节数": 1502878,
+      "SHA256": "f3203b5b5d6a85426625c6fb5fa517314c78ce3891a95673cd7b60c750d20d78"
+    },
+    {
+      "文件": "pdf_final/16_10.1080_13527258.2016.1171247.pdf",
+      "字节数": 345564,
+      "SHA256": "f571a4b62fff5a444b001c87cf9c3e9be0bdc5973f76645854f2c8d90b7cbb9a"
+    },
+    {
+      "文件": "pdf_final/17_10.1016_j.culher.2020.08.002.pdf",
+      "字节数": 248,
+      "SHA256": "4681fa6e4303ecc351521fa1c7c836c9f3d6774b11725d39885ec3bf8ff16561"
+    },
+    {
+      "文件": "pdf_final/18_10.1016_j.landurbplan.2019.02.019.pdf",
+      "字节数": 375898,
+      "SHA256": "cd614911c6d08e98401052903a07a0ea792c4b194f337a4eac0cdc08c8fcc191"
+    },
+    {
+      "文件": "pdf_final/19_10.68238_741941.pdf",
+      "字节数": 5564,
+      "SHA256": "dae2e9b56c56bf18c3e1f1b67cb4d2bd4dcacca3383dd0d55ed70662afdc0997"
+    },
+    {
+      "文件": "pdf_final/20_10.36922_jcau026240040.pdf",
+      "字节数": 4110715,
+      "SHA256": "dfcb46fd18ec3179472e7325fc6ecfb7b9f078fee1c2c148c0cb3110ba12268d"
+    },
+    {
+      "文件": "pdf_final/21_10.6007_ijarbss_v14-i8_22531.pdf",
+      "字节数": 421649,
+      "SHA256": "3d9c820ae532ec168840369920fcc490c559956c947a9f2a1cd032d746044e50"
+    },
+    {
+      "文件": "pdf_final/22_10.4995_heritage2025.2025.19262.pdf",
+      "字节数": 356352,
+      "SHA256": "9f7f2d09e3775c0e589c8ddef9667f3e71e87d9cc8384318d14ad3a21fb313a7"
+    },
+    {
+      "文件": "pdf_final/24_10.5204_jps.v2i1.49.pdf",
+      "字节数": 179532,
+      "SHA256": "e17dfad076d3c4bbd4cfdc0cd344f6b1b38246945086d1b185e46317b0ae8948"
+    },
+    {
+      "文件": "pdf_final/41_10.1186_bf03545686.pdf",
+      "字节数": 811977,
+      "SHA256": "5178d2ef37c8cf051eafae18434a2b486e8b071d6e38689481c2718bb43d6500"
+    },
+    {
+      "文件": "pdf_final/43_10.1186_s43238-024-00125-4.pdf",
+      "字节数": 3221956,
+      "SHA256": "ef24c8631f857b7014018023c150c47209054840c34e8c533cb86ddab3957aa9"
+    },
+    {
+      "文件": "pdf_final/44_10.1186_s43238-025-00227-7.pdf",
+      "字节数": 2579526,
+      "SHA256": "07ba2d2d7dfebd9f59fe8c3c0462d57c0f7372a900de281cb6cab261aa31fcd8"
+    },
+    {
+      "文件": "pdf_final/46_10.4995_heritage2025.2025.19487.pdf",
+      "字节数": 1121877,
+      "SHA256": "48245f0afbe709f4fdae5a7870b460dfa34cd9a86528c0dfa685b3e110e2d361"
+    },
+    {
+      "文件": "pdf_final/47_10.4995_heritage2025.2025.19325.pdf",
+      "字节数": 1860204,
+      "SHA256": "3094675cc8277bc09ee8f0415ef5870f8f29cb7d3c6387d63dc25bffef2f30be"
+    },
+    {
+      "文件": "pdf_final/48_10.4995_heritage2025.2025.19482.pdf",
+      "字节数": 1970161,
+      "SHA256": "7d4c3fa2087c235f46dca3aed06189cfa01b62ce9d4367ecb66be08e44e391d1"
+    },
+    {
+      "文件": "pdf_final/49_10.4995_heritage2025.2025.19480.pdf",
+      "字节数": 851968,
+      "SHA256": "70bfaf03b88cbfbe611bc0cf8038a3f3a312d150b8dff2f75c897981d43338a4"
+    },
+    {
+      "文件": "pdf_final/50_10.4995_heritage2025.2025.19406.pdf",
+      "字节数": 556667,
+      "SHA256": "75aeec4741b591169984b9da09bcd32442e9e693d15c35b1c8e1699001b8172c"
+    },
+    {
+      "文件": "pdf_final/51_10.4995_heritage2025.2025.19508.pdf",
+      "字节数": 548483,
+      "SHA256": "6661eb99b2c76a05a8fb3dd15047a4fd6959d51c9700c3dc40ab089af900c1d7"
+    },
+    {
+      "文件": "pdf_final/52_10.4995_heritage2025.2025.19226.pdf",
+      "字节数": 605905,
+      "SHA256": "4e3e76175d6246b3b4e247b1499eca9a73a5040ceeec99c85e9ba7d2348c4246"
+    },
+    {
+      "文件": "pdf_final/53_10.4995_heritage2025.2025.19333.pdf",
+      "字节数": 1768537,
+      "SHA256": "1903501a38b5d7311956e8b84695470d8e9cae34512eb302a96736f1571af698"
+    },
+    {
+      "文件": "pdf_final/54_10.4995_heritage2025.2025.19203.pdf",
+      "字节数": 589806,
+      "SHA256": "148d7f98baac508a665534e8d99ce67993c3b51665f800abf5a08645e66256d2"
+    },
+    {
+      "文件": "pdf_final/55_10.4995_heritage2025.2025.19843.pdf",
+      "字节数": 1359746,
+      "SHA256": "3b5d2ffd4fe51dc39f668787637308cc3757a193445f7ac468b3d30f84a453e0"
+    },
+    {
+      "文件": "pdf_final/56_10.4995_heritage2025.2025.19278.pdf",
+      "字节数": 2318869,
+      "SHA256": "59742cfb0751a9d88db8960adf6ed81bb4e7fddbbd6a4a7f00343b0044dcc8cd"
+    },
+    {
+      "文件": "pdf_final/57_10.4995_heritage2025.2025.19279.pdf",
+      "字节数": 982757,
+      "SHA256": "6badbcb88cf29c56696fd13293bee047f5a8cc86b3e11ba61c6211e72ceb8a5e"
+    },
+    {
+      "文件": "pdf_final/58_10.4995_heritage2025.2025.19453.pdf",
+      "字节数": 343757,
+      "SHA256": "a6d2ccb01b0951064cbe2db186b1ed732e280775223061900d382d9691ccf9d2"
+    },
+    {
+      "文件": "pdf_final/59_10.4995_heritage2025.2025.19524.pdf",
+      "字节数": 638922,
+      "SHA256": "3cd64866d7e247c64b96d54edbcd3be0e6dbd1492587f712f0aa8b1d0cbf77ef"
+    },
+    {
+      "文件": "pdf_final/60_10.4995_heritage2025.2025.19512.pdf",
+      "字节数": 1310369,
+      "SHA256": "43d76ac72613f8400054959e39f1116efebad3a553e83f1f89f8525249d829d6"
+    },
+    {
+      "文件": "pdf_final/61_10.4995_heritage2025.2025.19244.pdf",
+      "字节数": 1890531,
+      "SHA256": "29761a0d2f778344895a5b3e218634861bf86d82a9240f3cc3c99088ad82d430"
+    },
+    {
+      "文件": "pdf_final/62_10.4995_heritage2025.2025.19496.pdf",
+      "字节数": 2653166,
+      "SHA256": "a6ab432554accec1bc44dc42e396fdcdcb8c0b374d14c6a2b7523fb22d7102e0"
+    },
+    {
+      "文件": "pdf_final/63_10.4995_heritage2025.2025.19443.pdf",
+      "字节数": 2600129,
+      "SHA256": "d6a2274ed39948c34b9589def9a989d7d31b7905796cf94a2969cb1fd5f35d5c"
+    },
+    {
+      "文件": "pdf_final/64_10.4995_heritage2025.2025.19350.pdf",
+      "字节数": 827131,
+      "SHA256": "f289ce302129a669da999207d45a197810e0ff5942e3fa70cd9b6ec1743cec21"
+    },
+    {
+      "文件": "外网文献下载与摘要记录.md",
+      "字节数": 19470,
+      "SHA256": "d3433a7b55e6c478ee7d89aec55e09fe3cadda2fabee471049316c9b980be862"
+    },
+    {
+      "文件": "外网文献下载结果.csv",
+      "字节数": 38401,
+      "SHA256": "11820dd2a255bebc70c8e4814f9e4749d1405e5104ad166b47cb4baa8edfa88e"
+    },
+    {
+      "文件": "外网文献最终索引.csv",
+      "字节数": 68465,
+      "SHA256": "d491960db97adcfffc24ca54ab02fbe66e321cfc06b803377368252bfc99238d"
+    },
+    {
+      "文件": "摘要记录/01_10.1016_j.culher.2018.10.002.json",
+      "字节数": 2032,
+      "SHA256": "7a05b3c29e8d5d546e5eab59cf0c0156043c26df371c89659f1cf36dd96f9338"
+    },
+    {
+      "文件": "摘要记录/01_Mapping historic urban landscape values through social media.json",
+      "字节数": 1956,
+      "SHA256": "1bbc30437ddbb2359c63de85924d41f920a363f54e917adaabc0c853d0402fa6"
+    },
+    {
+      "文件": "摘要记录/02_10.17645_up.v7i1.4762.json",
+      "字节数": 4545,
+      "SHA256": "dae48352129c73b3ec616e2c663657dcf72f01ed4c5668dd3e40f4565c060e84"
+    },
+    {
+      "文件": "摘要记录/02_Conservation of Beirut’s Urban Heritage Values Through the Historic Urban Landscape Approach.json",
+      "字节数": 5838,
+      "SHA256": "6f97c81bfb3febd9e2a6eaad6726d1a2a4b5cbe207af6b3419d7f3585c8bc5a5"
+    },
+    {
+      "文件": "摘要记录/03_10.51347_jum.v13i1.4512.json",
+      "字节数": 2981,
+      "SHA256": "5e6148935ff61c7882d994d8d7ab5c7f0a9ce4151c8c4f8fd8e04a8d3d240c6e"
+    },
+    {
+      "文件": "摘要记录/03_Urban morphology, historic urban landscapes and the management of historic cities D. Rodwell.json",
+      "字节数": 2869,
+      "SHA256": "4019d6f2b1349bd76d61d06fb961946f321f42b265c6eb987a724051e39f5335"
+    },
+    {
+      "文件": "摘要记录/04_10.3390_su13105547.json",
+      "字节数": 5588,
+      "SHA256": "2efd9a5f21703acae7eacd1b86cb842d82e531ec8179d9f274816d5445743a5b"
+    },
+    {
+      "文件": "摘要记录/04_Identifying Challenges and Solutions in Cultural Heritage Adaptive Reuse through the Historic Urban Landscape Approach.json",
+      "字节数": 5476,
+      "SHA256": "2298861c4694bf29260359d2065562ba4ee545e08e3351e16d9834eabf4b21e1"
+    },
+    {
+      "文件": "摘要记录/05_10.3390_land12051020.json",
+      "字节数": 4499,
+      "SHA256": "00a980c16f2517484aee98ac1369a4b28e1738bfb35cc4d039c9acbc93a50ed6"
+    },
+    {
+      "文件": "摘要记录/05_The Historic Urban Landscape Approach and the Governance of World Heritage in Urban Contexts_ Reflections from Three E.json",
+      "字节数": 4486,
+      "SHA256": "0ed4e9f4920c7ecb08dbe9794eb13ae03e3c90abbd12291f8db5a29b6334e64e"
+    },
+    {
+      "文件": "摘要记录/06_10.3390_land11050600.json",
+      "字节数": 3817,
+      "SHA256": "1cee6b022455b6406ce8a43cee8d02d083dbbe0afeb186fdbcdc7ba1c52adb8f"
+    },
+    {
+      "文件": "摘要记录/06_Adaptive Sustainable Reuse for Cultural Heritage_ A Multiple Criteria Decision Aiding Approach Supporting Urban Develo.json",
+      "字节数": 4107,
+      "SHA256": "8573841e0a701a2dd1cd83acb2d8e9474bbeebe0974530ab53e9881cac4e429c"
+    },
+    {
+      "文件": "摘要记录/07_10.3390_land13081189.json",
+      "字节数": 3223,
+      "SHA256": "eb4279f65f414d9ac77e86746d163196af745d86cafe6f5ffcfbb3d1f65f2a41"
+    },
+    {
+      "文件": "摘要记录/07_Community Participation Strategy for Sustainable Urban Regeneration in Xiamen, China.json",
+      "字节数": 3775,
+      "SHA256": "1cd2a3e8e74798a1ad0cb5c492e27a62d29cac9d476b0db8e402fac56a33d881"
+    },
+    {
+      "文件": "摘要记录/08_10.3390_land13091396.json",
+      "字节数": 4955,
+      "SHA256": "f3c5d640c4f13de6aad4b93a54e5dd2a9b5b22eb1b027294a347fd6519661ef6"
+    },
+    {
+      "文件": "摘要记录/08_The Guidance of Public Value in China’s Historic Environment_ Research on Regeneration Strategies Using Taiyuan’s Bell.json",
+      "字节数": 3147,
+      "SHA256": "c0fb843b9b58decd6783721ffe8e25692615ce080a277faa0d1ad52eb1ff3db7"
+    },
+    {
+      "文件": "摘要记录/09_10.3390_land10060547.json",
+      "字节数": 1880,
+      "SHA256": "c989067c703e970f4ed01138aa175e280f99765faa963ac88dc62cc976cf312a"
+    },
+    {
+      "文件": "摘要记录/09_Landscape Character Assessment (LCA) in Historic Coal Mining Settings for Landscape Conservation_ A Systematic Review.json",
+      "字节数": 4913,
+      "SHA256": "9a3c227d2ef5e42981c800d66f8e051448925a8bed5ae8b901b1b8a6ac8fc966"
+    },
+    {
+      "文件": "摘要记录/10_10.3390_buildings13071582.json",
+      "字节数": 1761,
+      "SHA256": "66dbc32ec03fadcb7b7e17530346b530902668870ca4a58a8b0e3e61517ac78c"
+    },
+    {
+      "文件": "摘要记录/10_Urban Regeneration between Cultural Heritage Preservation and Revitalization_ Experiences with a Decision Support Tool.json",
+      "字节数": 1670,
+      "SHA256": "e21faae2114c6a39ab85d6e93e5254b2efecf81be55d6881dcb47d71866120be"
+    },
+    {
+      "文件": "摘要记录/11_10.3390_buildings16142775.json",
+      "字节数": 1428,
+      "SHA256": "98706675a9a5324859f37bf7b4d7db8325cde283afbd34b40c85e79c649e775d"
+    },
+    {
+      "文件": "摘要记录/11_A Dual Strategy in the Adaptive Reuse of Industrial Heritage Buildings_ The Shanghai West Bund Waterfront Refurbishmen.json",
+      "字节数": 1684,
+      "SHA256": "b61d030c1f6a8854d095d73742060b5a5655b8c073942ec0a828743b4098d37d"
+    },
+    {
+      "文件": "摘要记录/12_10.23969_sampurasun.v1i1.26.json",
+      "字节数": 3137,
+      "SHA256": "8ac5fb734ffeed6c87d84162448fff65a58579bb02ec10d6cd1dc56d098de216"
+    },
+    {
+      "文件": "摘要记录/12_Mapping Inclusion-Relevant Spatial Perceptions in Historic-District Renewal_ A Lefebvre-Based Spatial Evaluation Frame.json",
+      "字节数": 1351,
+      "SHA256": "80ee87f7335274b8260ca1c205258b51079338c4365d2fad8dfb4afb938d7400"
+    },
+    {
+      "文件": "摘要记录/13_10.1080_13527258.2021.1993310.json",
+      "字节数": 3018,
+      "SHA256": "aaa700a162db3bbf8a6907b2e64538f95bfee9055fe19a2ca0e1afe7685de20c"
+    },
+    {
+      "文件": "摘要记录/13_“HERITAGE & DEVELOPMENT” STRATEGY ON HISTORIC URBAN LANDSCAPE (HUL)_ THE ADDED VALUE OF MULTI-TEMPORAL HUB APPLICATION.json",
+      "字节数": 3652,
+      "SHA256": "15fccafe24870905e3874ee08478557e574892de126d9335666b00c29977683a"
+    },
+    {
+      "文件": "摘要记录/14_10.1080_01426397.2016.1156066.json",
+      "字节数": 2594,
+      "SHA256": "69863a9d64a8d088a13c824108a0810b47bd3e9b436e38e6a0b9ba92c9e02f88"
+    },
+    {
+      "文件": "摘要记录/14_CULTURAL MAPPING AS A TOOL IN HERITAGE CONSERVATION IN A WORLD HERITAGE SITE_ THE VIGAN CITY EXPERIENCE.json",
+      "字节数": 3810,
+      "SHA256": "a01d7cb032e9f7f2519b1407a0b3afca7bc2bb23233a361a4f97d8fffa2d5f0d"
+    },
+    {
+      "文件": "摘要记录/15_10.1186_s43238-025-00206-y.json",
+      "字节数": 2584,
+      "SHA256": "a68012e42148bd5ede26e65d81c9ff2abc4ea247d066a530fc3af4ee348518ad"
+    },
+    {
+      "文件": "摘要记录/15_Tyrannical participation approaches in China’s regeneration of Urban heritage areas_ a case study of baitasi historic .json",
+      "字节数": 2904,
+      "SHA256": "0d2cc236211df8c6b77746b9471bc0e9fc1e85c6021d7ad1ab9104a12eb1fabf"
+    },
+    {
+      "文件": "摘要记录/16_The Historic Urban Landscape paradigm and cities as cultural landscapes. Challenging orthodoxy in urban conservation.json",
+      "字节数": 3469,
+      "SHA256": "ade5ba75cf86bb46207f14ddece824aa3858f1ba0592f17d8f26cf722ebc9feb"
+    },
+    {
+      "文件": "摘要记录/17_Urban Heritage Sociocultural Impact Assessment (UHSCIA)_ scale development and psychometric validation.json",
+      "字节数": 3557,
+      "SHA256": "edbac65bdab7e15e0304af074c9ff167f03ebb2e402a751ada00402bcaa1bfa7"
+    },
+    {
+      "文件": "摘要记录/18_The significance of values_ heritage value typologies re-examined.json",
+      "字节数": 2963,
+      "SHA256": "cab67aa322baa151dcca3900e8956d56688d1db70d63b07a950ca4b5995a7d08"
+    },
+    {
+      "文件": "摘要记录/19_Heritage Impact Assessment, beyond an Assessment Tool_ A comparative analysis of urban development impact on visual in.json",
+      "字节数": 2952,
+      "SHA256": "2dba12571ab23edb28e1b4a9b54a6b154482b9e54ea080cdffc7ae304e8f368d"
+    },
+    {
+      "文件": "摘要记录/20_Does mapping improve public participation_ Exploring the pros and cons of using public participation GIS in urban plan.json",
+      "字节数": 2917,
+      "SHA256": "4b721e913ac3404ab4c80b925c0a109354bcb63dcd75c97689bc376592b96a8f"
+    },
+    {
+      "文件": "摘要记录/21_Applicability of the Historic Urban Landscape Approach to Heritage Conservation and Urban Development Challenges in Ir.json",
+      "字节数": 1640,
+      "SHA256": "fb04a0135044f65534fe152fe1831409d77753f9606b81d7e2c477b2aa0cb7c8"
+    },
+    {
+      "文件": "摘要记录/22_Collaborative conservation and regeneration in the Jingdezhen imperial kiln historic district.json",
+      "字节数": 5329,
+      "SHA256": "7816d47b38004b3282134dbe80eec76197307fa1115cd2c3421cf125c1adf4c7"
+    },
+    {
+      "文件": "摘要记录/23_Investigating Heritage-LED Urban Regeneration Strategy for the Historic District of Seremban.json",
+      "字节数": 4047,
+      "SHA256": "6c24ed092b53cd2aa229491a1a8424b4ac7d7fc299c00b88780946700597d603"
+    }
+  ]
+}
