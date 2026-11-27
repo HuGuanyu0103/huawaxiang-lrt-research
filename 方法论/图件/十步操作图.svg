@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="1200" viewBox="0 0 1020 1200">
+<rect width="1020" height="1200" fill="#ffffff"/>
+<text x="45" y="47" font-family="Noto Sans SC" font-size="25" fill="#182c3e">按步骤做，带着成果进入下一步</text>
+<circle cx="75" cy="120" r="24" fill="#166b62"/>
+<text x="75" y="127" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">1</text>
+<text x="122" y="117" font-family="Noto Sans SC" font-size="24" fill="#1f2937">定问题和范围</text>
+<text x="520" y="117" font-family="Noto Sans SC" font-size="22" fill="#166b62">范围图＋当前问题</text>
+<line x1="122" y1="155" x2="949" y2="155" stroke="#dde3e8" stroke-width="1"/>
+<line x1="75" y1="145" x2="75" y2="160" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="69,160 81,160 75,169" fill="#94a3b8"/>
+<circle cx="75" cy="219" r="24" fill="#166b62"/>
+<text x="75" y="226" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">2</text>
+<text x="122" y="216" font-family="Noto Sans SC" font-size="24" fill="#1f2937">调查今天的场地</text>
+<text x="520" y="216" font-family="Noto Sans SC" font-size="22" fill="#166b62">空间／活动／管理／意义记录</text>
+<line x1="122" y1="254" x2="949" y2="254" stroke="#dde3e8" stroke-width="1"/>
+<line x1="75" y1="244" x2="75" y2="259" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="69,259 81,259 75,268" fill="#94a3b8"/>
+<circle cx="75" cy="318" r="24" fill="#166b62"/>
+<text x="75" y="325" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">3</text>
+<text x="122" y="315" font-family="Noto Sans SC" font-size="24" fill="#1f2937">还原有据的历史状态</text>
+<text x="520" y="304" font-family="Noto Sans SC" font-size="22" fill="#166b62">时期图或关系示意</text>
+<text x="520" y="335" font-family="Noto Sans SC" font-size="18" fill="#166b62">附来源与精度说明</text>
+<line x1="122" y1="353" x2="949" y2="353" stroke="#dde3e8" stroke-width="1"/>
+<line x1="75" y1="343" x2="75" y2="358" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="69,358 81,358 75,367" fill="#94a3b8"/>
+<circle cx="75" cy="417" r="24" fill="#166b62"/>
+<text x="75" y="424" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">4</text>
+<text x="122" y="414" font-family="Noto Sans SC" font-size="24" fill="#1f2937">比较前后变化</text>
+<text x="520" y="414" font-family="Noto Sans SC" font-size="22" fill="#166b62">变化图＋变化说明</text>
+<line x1="122" y1="452" x2="949" y2="452" stroke="#dde3e8" stroke-width="1"/>
+<line x1="75" y1="442" x2="75" y2="457" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="69,457 81,457 75,466" fill="#94a3b8"/>
+<circle cx="75" cy="516" r="24" fill="#916522"/>
+<text x="75" y="523" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">5</text>
+<text x="122" y="513" font-family="Noto Sans SC" font-size="24" fill="#1f2937">解释关系和问题</text>
+<text x="520" y="513" font-family="Noto Sans SC" font-size="22" fill="#916522">联系图＋影响与回应依据</text>
+<line x1="122" y1="551" x2="949" y2="551" stroke="#dde3e8" stroke-width="1"/>
+<line x1="75" y1="541" x2="75" y2="556" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="69,556 81,556 75,565" fill="#94a3b8"/>
+<circle cx="75" cy="615" r="24" fill="#916522"/>
+<text x="75" y="622" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">6</text>
+<text x="122" y="612" font-family="Noto Sans SC" font-size="24" fill="#1f2937">确定维护改善目标</text>
+<text x="520" y="612" font-family="Noto Sans SC" font-size="22" fill="#916522">为谁维护／改善什么</text>
+<line x1="122" y1="650" x2="949" y2="650" stroke="#dde3e8" stroke-width="1"/>
+<line x1="75" y1="640" x2="75" y2="655" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="69,655 81,655 75,664" fill="#94a3b8"/>
+<circle cx="75" cy="714" r="24" fill="#916522"/>
+<text x="75" y="721" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">7</text>
+<text x="122" y="711" font-family="Noto Sans SC" font-size="24" fill="#1f2937">辨认目标成立的条件</text>
+<text x="520" y="711" font-family="Noto Sans SC" font-size="22" fill="#916522">原物／性能／组织条件</text>
+<line x1="122" y1="749" x2="949" y2="749" stroke="#dde3e8" stroke-width="1"/>
+<line x1="75" y1="739" x2="75" y2="754" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="69,754 81,754 75,763" fill="#94a3b8"/>
+<circle cx="75" cy="813" r="24" fill="#916522"/>
+<text x="75" y="820" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">8</text>
+<text x="122" y="810" font-family="Noto Sans SC" font-size="24" fill="#1f2937">写可以落图的要求</text>
+<text x="520" y="810" font-family="Noto Sans SC" font-size="22" fill="#916522">要求图＋检查方法</text>
+<line x1="122" y1="848" x2="949" y2="848" stroke="#dde3e8" stroke-width="1"/>
+<line x1="75" y1="838" x2="75" y2="853" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="69,853 81,853 75,862" fill="#94a3b8"/>
+<circle cx="75" cy="912" r="24" fill="#3657a6"/>
+<text x="75" y="919" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">9</text>
+<text x="122" y="909" font-family="Noto Sans SC" font-size="24" fill="#1f2937">画备选并整合总图</text>
+<text x="520" y="909" font-family="Noto Sans SC" font-size="22" fill="#3657a6">平剖面＋整体方案</text>
+<line x1="122" y1="947" x2="949" y2="947" stroke="#dde3e8" stroke-width="1"/>
+<line x1="75" y1="937" x2="75" y2="952" stroke="#94a3b8" stroke-width="2"/>
+<polygon points="69,952 81,952 75,961" fill="#94a3b8"/>
+<circle cx="75" cy="1011" r="24" fill="#3657a6"/>
+<text x="75" y="1018" text-anchor="middle" font-family="Noto Sans SC" font-size="20" fill="#ffffff">10</text>
+<text x="122" y="1008" font-family="Noto Sans SC" font-size="24" fill="#1f2937">比较、修改、深化</text>
+<text x="520" y="1008" font-family="Noto Sans SC" font-size="22" fill="#3657a6">设计图纸＋取舍理由</text>
+<line x1="122" y1="1046" x2="949" y2="1046" stroke="#dde3e8" stroke-width="1"/>
+<text x="45" y="1123" font-family="Noto Sans SC" font-size="19" fill="#566575">资料不足回去补查；目标冲突重议；条件成立但图上做不到，就换实现。</text>
+<text x="45" y="1165" font-family="Noto Sans SC" font-size="19" fill="#566575">各步可回查；独立当代需要可直接进入目标讨论。</text>
+</svg>

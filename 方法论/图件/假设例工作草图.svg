@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="930" viewBox="0 0 1080 930">
+<rect width="1080" height="930" fill="white"/>
+<text x="40" y="40" font-family="Noto Sans SC" font-size="25" fill="#172f42">假设例：路径变化怎样进入设计</text>
+<text x="40" y="70" font-family="Noto Sans SC" font-size="17" fill="#667788">只示意空间关系，不表示实测尺寸、权属或已经发生的火瓦巷事实</text>
+<text x="40" y="115" font-family="Noto Sans SC" font-size="22" fill="#166b62">先比较历史和现状</text>
+<text x="50" y="160" font-family="Noto Sans SC" font-size="20">早期状态</text>
+<text x="570" y="160" font-family="Noto Sans SC" font-size="20">后来状态／今天待查</text>
+<rect x="50" y="190" width="150" height="130" fill="#eef4f1" stroke="#517b72"/><text x="95" y="260" font-family="Noto Sans SC" font-size="22">甲院</text>
+<rect x="350" y="190" width="150" height="130" fill="#eef4f1" stroke="#517b72"/><text x="395" y="260" font-family="Noto Sans SC" font-size="22">乙院</text>
+<line x1="200" y1="252" x2="350" y2="252" stroke="#166b62" stroke-width="4"/><text x="222" y="233" font-family="Noto Sans SC" font-size="18">原联系</text>
+<rect x="570" y="190" width="145" height="130" fill="#eef4f1" stroke="#517b72"/><text x="612" y="260" font-family="Noto Sans SC" font-size="22">甲院</text>
+<rect x="875" y="190" width="145" height="130" fill="#eef4f1" stroke="#517b72"/><text x="918" y="260" font-family="Noto Sans SC" font-size="22">乙院</text>
+<rect x="733" y="214" width="123" height="84" fill="#efe0c8" stroke="#9b7137"/><text x="755" y="248" font-family="Noto Sans SC" font-size="18">后增</text><text x="755" y="274" font-family="Noto Sans SC" font-size="18">储物间</text>
+<polyline points="642,320 642,351 946,351 946,320" fill="none" stroke="#c38336" stroke-width="3"/><text x="734" y="381" font-family="Noto Sans SC" font-size="17">绕行与用途均须核查</text>
+<line x1="40" y1="410" x2="1040" y2="410" stroke="#d4dde4"/>
+<text x="40" y="447" font-family="Noto Sans SC" font-size="22" fill="#916522">再把发现改写为要求</text>
+<text x="40" y="485" font-family="Noto Sans SC" font-size="19">调查：谁在何时经过、停留；储物还用于什么；哪条路实际可以进入。</text>
+<text x="40" y="520" font-family="Noto Sans SC" font-size="19">要求：改善两院联系；停留与通行相容；回应储物；保护有据的重要原物。</text>
+<text x="40" y="555" font-family="Noto Sans SC" font-size="19">图上检查：路线、入口、停留点、新旧界面；图旁核对：开放与维护安排。</text>
+<line x1="40" y1="582" x2="1040" y2="582" stroke="#d4dde4"/>
+<text x="40" y="622" font-family="Noto Sans SC" font-size="22" fill="#3657a6">最后画不同的空间回答</text>
+<text x="50" y="666" font-family="Noto Sans SC" font-size="20">A 调整储物，改善原联系</text>
+<text x="570" y="666" font-family="Noto Sans SC" font-size="20">B 保留用途，另组邻近联系</text>
+<rect x="50" y="701" width="100" height="92" fill="#eef4f1" stroke="#517b72"/><text x="76" y="755" font-family="Noto Sans SC" font-size="18">甲院</text>
+<rect x="388" y="701" width="100" height="92" fill="#eef4f1" stroke="#517b72"/><text x="414" y="755" font-family="Noto Sans SC" font-size="18">乙院</text>
+<polyline points="150,755 388,755" fill="none" stroke="#3657a6" stroke-width="4"/>
+<rect x="211" y="696" width="109" height="38" fill="#e7eafa" stroke="#3657a6"/><text x="229" y="722" font-family="Noto Sans SC" font-size="16">调整储物</text>
+<circle cx="267" cy="784" r="17" fill="#dce7f8" stroke="#3657a6"/>
+<rect x="570" y="701" width="100" height="92" fill="#eef4f1" stroke="#517b72"/><text x="596" y="755" font-family="Noto Sans SC" font-size="18">甲院</text>
+<rect x="908" y="701" width="100" height="92" fill="#eef4f1" stroke="#517b72"/><text x="934" y="755" font-family="Noto Sans SC" font-size="18">乙院</text>
+<rect x="728" y="701" width="122" height="60" fill="#efe0c8" stroke="#9b7137"/><text x="748" y="737" font-family="Noto Sans SC" font-size="17">保留储物</text>
+<polyline points="670,773 700,773 700,811 877,811 877,773 908,773" fill="none" stroke="#3657a6" stroke-width="4"/>
+<circle cx="789" cy="785" r="17" fill="#dce7f8" stroke="#3657a6"/>
+<text x="40" y="862" font-family="Noto Sans SC" font-size="18" fill="#566575">圆点示意停留位置。两案以同一要求比较，不预选优胜；关键尺寸与实施条件另核。</text>
+<text x="40" y="898" font-family="Noto Sans SC" font-size="18" fill="#566575">旧路径提供分析线索，不能直接推出拆除加建；A与B都可能需要返工。</text>
+</svg>

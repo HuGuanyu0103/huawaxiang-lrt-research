@@ -1,0 +1,10 @@
+# Temporary files and local credentials
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.log
+.env
+.env.*
+.lark-input/
+.github-credentials/
