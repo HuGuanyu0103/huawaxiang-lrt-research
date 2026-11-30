@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620">
+<rect width="1120" height="620" fill="white"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#333"/></marker></defs>
+<rect x="390" y="25" width="340" height="92" rx="4" fill="#fafafa" stroke="#333" stroke-width="1.4"/>
+<text x="560.0" y="59" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#111">历史资料与现状调查</text>
+<path d="M404 74H716" stroke="#aaa"/>
+<text x="560.0" y="108" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">共同底图、对象与来源</text>
+<rect x="45" y="177" width="300" height="218" rx="4" fill="#fafafa" stroke="#333" stroke-width="1.4"/>
+<text x="195.0" y="211" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#111">层积识别</text>
+<path d="M59 226H331" stroke="#aaa"/>
+<text x="195.0" y="260" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">历史阶段与空间状态</text>
+<text x="195.0" y="290" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">要素变化及留存联系</text>
+<text x="195.0" y="320" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">输出：历史与现状分析图</text>
+<rect x="410" y="177" width="300" height="218" rx="4" fill="#fafafa" stroke="#333" stroke-width="1.4"/>
+<text x="560.0" y="211" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#111">关联分析</text>
+<path d="M424 226H696" stroke="#aaa"/>
+<text x="560.0" y="260" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">空间、使用与主体意义</text>
+<text x="560.0" y="290" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">价值目标与延续条件</text>
+<text x="560.0" y="320" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">输出：目标和条件说明</text>
+<rect x="775" y="177" width="300" height="218" rx="4" fill="#fafafa" stroke="#333" stroke-width="1.4"/>
+<text x="925.0" y="211" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" fill="#111">设计转译</text>
+<path d="M789 226H1061" stroke="#aaa"/>
+<text x="925.0" y="260" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">设计要求与空间回应</text>
+<text x="925.0" y="290" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">整体方案与关键备选</text>
+<text x="925.0" y="320" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">输出：图纸、比较及深化</text>
+<path d="M390 75H195V177" fill="none" stroke="#333" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M560 117V177" fill="none" stroke="#333" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M730 75H925V177" fill="none" stroke="#333" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M345 287H410" fill="none" stroke="#333" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M710 287H775" fill="none" stroke="#333" stroke-width="1.7" marker-end="url(#arrow)"/>
+<path d="M925 395V459H195V395" fill="none" stroke="#333" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<path d="M560 459V395" fill="none" stroke="#333" stroke-width="1.7" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="560" y="492" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" fill="#111">资料补充、条件冲突与方案反馈</text>
+<text x="560" y="548" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" fill="#111">当代需求、权利及技术条件贯穿三个环节</text>
+<text x="560" y="585" text-anchor="middle" font-family="Noto Sans CJK SC" font-size="18" font-weight="400" fill="#111">延续条件：原物及位置　·　空间性能　·　组织条件</text>
+</svg>
