@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1710" viewBox="0 0 1400 1710">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8197A6"/></marker></defs>
+<rect width="1400" height="1710" fill="#F6F8FA"/>
+<text x="54" y="63" font-family="Noto Sans CJK SC, sans-serif" font-size="38" fill="#17364D" font-weight="bold">LRT｜从材料到设计交付</text>
+<text x="54" y="103" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#526574" font-weight="normal">11个工作步骤 · 输入材料、判断与成果逐步衔接</text>
+<text x="54" y="140" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#526574" font-weight="normal">③历史变化与④关系分析也接受②现状材料；设计推演可促使前序判断修订。</text>
+<text x="55" y="182" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#526574" font-weight="bold">步骤</text>
+<text x="322" y="182" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#526574" font-weight="bold">输入材料</text>
+<text x="685" y="182" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#526574" font-weight="bold">关键判断</text>
+<text x="1065" y="182" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#526574" font-weight="bold">交付成果</text>
+<rect x="40" y="199" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="199" width="7" height="100" rx="3" fill="#667585"/>
+<text x="58" y="229" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#667585" font-weight="bold">01  准备</text>
+<text x="58" y="265" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">明确任务与范围</text>
+<text x="322" y="253" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">任务书、底图、权属管理线索</text>
+<text x="685" y="253" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">任务、三条边界与两个时间区间</text>
+<text x="1065" y="253" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">任务说明、范围图、对象名录</text>
+<path d="M 171 300 L 171 311" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="313" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="313" width="7" height="100" rx="3" fill="#287D85"/>
+<text x="58" y="343" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#287D85" font-weight="bold">02  L 层积</text>
+<text x="58" y="379" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">整理材料与证据</text>
+<text x="322" y="367" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">历史、现状、主体与技术材料</text>
+<text x="685" y="367" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">对象时段是否一致？支持到哪里？</text>
+<text x="1065" y="367" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">来源索引、底图、缺口清单</text>
+<path d="M 171 414 L 171 425" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="427" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="427" width="7" height="100" rx="3" fill="#287D85"/>
+<text x="58" y="457" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#287D85" font-weight="bold">03  L 层积</text>
+<text x="58" y="493" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">比较历史阶段与变化</text>
+<text x="322" y="481" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">可比较的历史状态与现状</text>
+<text x="685" y="481" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">六方面怎样变化？原因是否有据？</text>
+<text x="1065" y="481" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">阶段图、变化图与解释</text>
+<path d="M 171 528 L 171 539" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="541" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="541" width="7" height="100" rx="3" fill="#887042"/>
+<text x="58" y="571" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#887042" font-weight="bold">04  R 关联</text>
+<text x="58" y="607" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">解释空间与主体关系</text>
+<text x="322" y="595" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">空间活动、主体与管理记录</text>
+<text x="685" y="595" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">什么关系仍起作用？是否待补证？</text>
+<text x="1065" y="595" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">关系图、结论与待核条件</text>
+<path d="M 171 642 L 171 653" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="655" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="655" width="7" height="100" rx="3" fill="#887042"/>
+<text x="58" y="685" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#887042" font-weight="bold">05  R 关联</text>
+<text x="58" y="721" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">形成价值与更新目标</text>
+<text x="322" y="709" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">价值认识、现状需要及意见</text>
+<text x="685" y="709" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">维护什么？改善什么？对谁重要？</text>
+<text x="1065" y="709" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">目标清单、冲突与协商事项</text>
+<path d="M 171 756 L 171 767" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="769" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="769" width="7" height="100" rx="3" fill="#887042"/>
+<text x="58" y="799" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#887042" font-weight="bold">06  R 关联</text>
+<text x="58" y="835" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">识别目标的延续条件</text>
+<text x="322" y="823" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">明确目标与依赖关系证据</text>
+<text x="685" y="823" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">改变何种条件会影响目标成立？</text>
+<text x="1065" y="823" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">条件表、改变后果与前提</text>
+<path d="M 171 870 L 171 881" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="883" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="883" width="7" height="100" rx="3" fill="#385D8C"/>
+<text x="58" y="913" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#385D8C" font-weight="bold">07  T 转译</text>
+<text x="58" y="949" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">形成设计要求</text>
+<text x="322" y="937" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">目标、条件、任务与规定</text>
+<text x="685" y="937" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">要求怎样在图纸或材料中检查？</text>
+<text x="1065" y="937" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">设计要求、位置与检查方式</text>
+<path d="M 171 984 L 171 995" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="997" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="997" width="7" height="100" rx="3" fill="#385D8C"/>
+<text x="58" y="1027" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#385D8C" font-weight="bold">08  T 转译</text>
+<text x="58" y="1063" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">组织整体方案与备选</text>
+<text x="322" y="1051" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">共同要求、底图、功能与限制</text>
+<text x="685" y="1051" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">怎样组合空间？备选差异何在？</text>
+<text x="1065" y="1051" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">整体方案、关键备选图</text>
+<path d="M 171 1098 L 171 1109" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="1111" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="1111" width="7" height="100" rx="3" fill="#385D8C"/>
+<text x="58" y="1141" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#385D8C" font-weight="bold">09  T 转译</text>
+<text x="58" y="1177" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">比较备选并取舍</text>
+<text x="322" y="1165" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">同任务、相近深度的备选</text>
+<text x="685" y="1165" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">满足哪些要求？承担哪些损失？</text>
+<text x="1065" y="1165" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">比较表、取舍理由与待核项</text>
+<path d="M 171 1212 L 171 1223" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="1225" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="1225" width="7" height="100" rx="3" fill="#385D8C"/>
+<text x="58" y="1255" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#385D8C" font-weight="bold">10  T 转译</text>
+<text x="58" y="1291" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">深化完整设计交付</text>
+<text x="322" y="1279" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">方案决定、补充技术与主体材料</text>
+<text x="685" y="1279" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">各尺度是否一致？前提落实了吗？</text>
+<text x="1065" y="1279" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">完整设计、要求对应与版本</text>
+<path d="M 171 1326 L 171 1337" stroke="#8197A6" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="1339" width="1320" height="100" rx="10" fill="white" stroke="#DDE5EB"/>
+<rect x="40" y="1339" width="7" height="100" rx="3" fill="#715B7E"/>
+<text x="58" y="1369" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#715B7E" font-weight="bold">11  过程检视</text>
+<text x="58" y="1405" font-family="Noto Sans CJK SC, sans-serif" font-size="22" fill="#17364D" font-weight="bold">回查依据与方法作用</text>
+<text x="322" y="1393" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">来源链、真实前后判断与方案</text>
+<text x="685" y="1393" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">判断有据吗？额外作用有对照吗？</text>
+<text x="1065" y="1393" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">回查记录、作用与不足说明</text>
+<rect x="40" y="1477" width="1320" height="118" rx="10" fill="#E9EFF3"/>
+<text x="60" y="1510" font-family="Noto Sans CJK SC, sans-serif" font-size="21" fill="#17364D" font-weight="bold">反馈到具体问题</text>
+<text x="60" y="1541" font-family="Noto Sans CJK SC, sans-serif" font-size="21" fill="#233746" font-weight="normal">证据不足回②  ·  关系不明回④  ·  目标冲突回⑤  ·  条件遗漏回⑥  ·  空间实现调整回⑧</text>
+<text x="60" y="1571" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#233746" font-weight="normal">固定选项记录状态；价值理由、具体条件与方案由材料和设计填写。没有自动选优，也没有预填调查结论。</text>
+<text x="54" y="1634" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#526574" font-weight="normal">依据：前三章评阅修订稿第三章与附录A；11步及填写菜单为本次操作化整理。</text>
+<text x="54" y="1665" font-family="Noto Sans CJK SC, sans-serif" font-size="18" fill="#526574" font-weight="normal">完整字段、选项与假设示例见配套流程表和Excel。</text>
+</svg>
