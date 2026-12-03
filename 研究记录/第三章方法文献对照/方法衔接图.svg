@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1020" viewBox="0 0 1200 1020">
+<rect x="0" y="0" width="1200" height="1020" fill="#F7F8F5"/>
+<text x="70" y="66" font-size="30" font-family="Noto Sans CJK SC" fill="#1F343A">同一片区内的方法衔接与文献分工</text>
+<text x="70" y="104" font-size="20" font-family="Noto Sans CJK SC" fill="#506269">16、24、25、26号区域作为整体；内部分析共同服务于片区设计</text>
+<circle cx="100" cy="202" r="27" fill="#2C5264"/>
+<text x="100" y="210" text-anchor="middle" font-size="24" font-family="sans-serif" fill="white">1</text>
+<rect x="165" y="150" width="850" height="118" rx="12" fill="white" stroke="#2C5264" stroke-width="2"/>
+<text x="190" y="184" font-size="25" font-family="Noto Sans CJK SC" fill="#2C5264">资料与层积识别</text>
+<text x="190" y="218" font-size="21" font-family="Noto Sans CJK SC" fill="#243A40">共同底图、分期、对象对应</text>
+<text x="190" y="248" font-size="18" font-family="Noto Sans CJK SC" fill="#607078">蔡冉 · 刘锦</text>
+<line x1="590" y1="268" x2="590" y2="297" stroke="#70878D" stroke-width="2"/>
+<polygon points="583,295 597,295 590,306" fill="#70878D"/>
+<circle cx="100" cy="358" r="27" fill="#377D89"/>
+<text x="100" y="366" text-anchor="middle" font-size="24" font-family="sans-serif" fill="white">2</text>
+<rect x="165" y="306" width="850" height="118" rx="12" fill="white" stroke="#377D89" stroke-width="2"/>
+<text x="190" y="340" font-size="25" font-family="Noto Sans CJK SC" fill="#377D89">关联分析</text>
+<text x="190" y="374" font-size="21" font-family="Noto Sans CJK SC" fill="#243A40">历史变化、空间使用、周边联系</text>
+<text x="190" y="404" font-size="18" font-family="Noto Sans CJK SC" fill="#607078">蔡冉 · 董亦楠 · 刘祎绯</text>
+<line x1="590" y1="424" x2="590" y2="453" stroke="#70878D" stroke-width="2"/>
+<polygon points="583,451 597,451 590,462" fill="#70878D"/>
+<circle cx="100" cy="514" r="27" fill="#5E7D57"/>
+<text x="100" y="522" text-anchor="middle" font-size="24" font-family="sans-serif" fill="white">3</text>
+<rect x="165" y="462" width="850" height="118" rx="12" fill="white" stroke="#5E7D57" stroke-width="2"/>
+<text x="190" y="496" font-size="25" font-family="Noto Sans CJK SC" fill="#5E7D57">价值、目标与条件</text>
+<text x="190" y="530" font-size="21" font-family="Noto Sans CJK SC" fill="#243A40">承载特征、主体需要、现实限制</text>
+<text x="190" y="560" font-size="18" font-family="Noto Sans CJK SC" fill="#607078">余俊颖 · Mason · 布拉宪章</text>
+<line x1="590" y1="580" x2="590" y2="609" stroke="#70878D" stroke-width="2"/>
+<polygon points="583,607 597,607 590,618" fill="#70878D"/>
+<circle cx="100" cy="670" r="27" fill="#A27438"/>
+<text x="100" y="678" text-anchor="middle" font-size="24" font-family="sans-serif" fill="white">4</text>
+<rect x="165" y="618" width="850" height="118" rx="12" fill="white" stroke="#A27438" stroke-width="2"/>
+<text x="190" y="652" font-size="25" font-family="Noto Sans CJK SC" fill="#A27438">设计转译</text>
+<text x="190" y="686" font-size="21" font-family="Noto Sans CJK SC" fill="#243A40">片区要求、空间方案、关键取舍</text>
+<text x="190" y="716" font-size="18" font-family="Noto Sans CJK SC" fill="#607078">董亦楠 · 刘锦 · 朱犇</text>
+<line x1="590" y1="736" x2="590" y2="765" stroke="#70878D" stroke-width="2"/>
+<polygon points="583,763 597,763 590,774" fill="#70878D"/>
+<circle cx="100" cy="826" r="27" fill="#805A69"/>
+<text x="100" y="834" text-anchor="middle" font-size="24" font-family="sans-serif" fill="white">5</text>
+<rect x="165" y="774" width="850" height="118" rx="12" fill="white" stroke="#805A69" stroke-width="2"/>
+<text x="190" y="808" font-size="25" font-family="Noto Sans CJK SC" fill="#805A69">方法检视与反馈</text>
+<text x="190" y="842" font-size="21" font-family="Noto Sans CJK SC" fill="#243A40">整体影响、依据核对、修订记录</text>
+<text x="190" y="872" font-size="18" font-family="Noto Sans CJK SC" fill="#607078">朱犇 · DRM · 影响评价</text>
+<polyline points="1015,833 1090,833 1090,521 1025,521" fill="none" stroke="#A27438" stroke-width="2" stroke-dasharray="8 6"/>
+<polygon points="1027,514 1027,528 1015,521" fill="#A27438"/>
+<text x="1050" y="938" text-anchor="middle" font-size="18" font-family="Noto Sans CJK SC" fill="#A27438">检视促成前序判断修订</text>
+<text x="70" y="982" font-size="18" font-family="Noto Sans CJK SC" fill="#607078">方法组合建议：来源详见正文；具体对象、目标及空间结论由项目资料支持。</text>
+</svg>
