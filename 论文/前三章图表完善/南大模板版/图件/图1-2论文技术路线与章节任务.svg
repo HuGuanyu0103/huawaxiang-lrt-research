@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="750" viewBox="0 0 1120 750">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#53616B"/></marker></defs>
+<rect width="1120" height="750" fill="white"/>
+<text x="560" y="48" font-family="Noto Sans CJK SC" font-size="28" text-anchor="middle" fill="#202C34" font-weight="700">研究问题—方法建构—案例应用—作用检视</text>
+<text x="195" y="94" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">章节</text>
+<text x="618" y="94" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">主要任务与成果</text>
+<rect x="28" y="121" width="250" height="75" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="153" y="171" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">第一、二章</text>
+<rect x="304" y="121" width="738" height="75" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="328" y="153" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">提出问题与综述定位</text>
+<text x="328" y="186" font-family="Noto Sans CJK SC" font-size="23" text-anchor="start" fill="#202C34" font-weight="400">明确研究对象、方法需求及既有研究依据</text>
+<line x1="670" y1="196" x2="670" y2="214" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="217" width="250" height="75" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="153" y="267" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">第三章</text>
+<rect x="304" y="217" width="738" height="75" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="328" y="249" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">建构分析与转译方法</text>
+<text x="328" y="282" font-family="Noto Sans CJK SC" font-size="23" text-anchor="start" fill="#202C34" font-weight="400">形成资料、关系、条件、要求及方案的衔接</text>
+<line x1="670" y1="292" x2="670" y2="310" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="313" width="250" height="75" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="153" y="363" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">第四章</text>
+<rect x="304" y="313" width="738" height="75" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="328" y="345" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">整理案例基础与任务</text>
+<text x="328" y="378" font-family="Noto Sans CJK SC" font-size="23" text-anchor="start" fill="#202C34" font-weight="400">范围与对象、历史与现状材料、更新需求</text>
+<line x1="670" y1="388" x2="670" y2="406" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="409" width="250" height="75" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="153" y="459" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">第五章</text>
+<rect x="304" y="409" width="738" height="75" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="328" y="441" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">展开层积与关联分析</text>
+<text x="328" y="474" font-family="Noto Sans CJK SC" font-size="23" text-anchor="start" fill="#202C34" font-weight="400">空间及使用联系、价值特征、目标与条件</text>
+<line x1="670" y1="484" x2="670" y2="502" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="505" width="250" height="75" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="153" y="555" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">第六章</text>
+<rect x="304" y="505" width="738" height="75" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="328" y="537" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">设计转译与应用</text>
+<text x="328" y="570" font-family="Noto Sans CJK SC" font-size="23" text-anchor="start" fill="#202C34" font-weight="400">片区整体方案、必要局部深化及关键取舍</text>
+<line x1="670" y1="580" x2="670" y2="598" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="601" width="250" height="75" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="153" y="651" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">第七章</text>
+<rect x="304" y="601" width="738" height="75" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="328" y="633" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">讨论方法作用与适用范围</text>
+<text x="328" y="666" font-family="Noto Sans CJK SC" font-size="23" text-anchor="start" fill="#202C34" font-weight="400">关键过程记录、依据与局限、可调整环节</text>
+<polyline points="1047,640 1080,640 1080,252 1047,252" fill="none" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="8 6"/>
+<text x="560" y="727" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#53616B" font-weight="400">实线：论证与成果衔接　　虚线：案例新增认识返回方法组织</text>
+</svg>

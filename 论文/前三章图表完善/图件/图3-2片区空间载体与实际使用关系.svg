@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="840" viewBox="0 0 1120 840">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#53616B"/></marker></defs>
+<rect width="1120" height="840" fill="white"/>
+<rect x="28" y="20" width="1064" height="48" rx="0" fill="#EAF0F3" stroke="#EAF0F3" stroke-width="1.7"/>
+<text x="48" y="53" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">空间载体与使用关系从片区整体中共同辨认</text>
+<rect x="28" y="96" width="1064" height="336" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="52" y="136" font-family="Noto Sans CJK SC" font-size="26" text-anchor="start" fill="#202C34" font-weight="700">片区及外围联系</text>
+<rect x="62" y="165" width="510" height="229" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="82" y="185" width="150" height="65" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="157" y="228" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="400">建筑甲</text>
+<rect x="365" y="185" width="182" height="65" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="456" y="228" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="400">建筑乙</text>
+<rect x="235" y="276" width="176" height="85" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="323" y="326" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="400">共享院落</text>
+<polyline points="82,366 148,366 148,287 323,287 323,260 454,260" fill="none" stroke="#456475" stroke-width="5"/>
+<text x="465" y="370" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">路径／入口</text>
+<text x="613" y="197" font-family="Noto Sans CJK SC" font-size="23" text-anchor="start" fill="#202C34" font-weight="400">形态记录：建筑、院落、路径与界面</text>
+<text x="613" y="254" font-family="Noto Sans CJK SC" font-size="23" text-anchor="start" fill="#202C34" font-weight="400">使用记录：进入、穿行、停留与服务</text>
+<text x="613" y="311" font-family="Noto Sans CJK SC" font-size="23" text-anchor="start" fill="#202C34" font-weight="400">管理记录：已知边界、时段与协商前提</text>
+<line x1="573" y1="316" x2="601" y2="316" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="52" y="412" font-family="Noto Sans CJK SC" font-size="21" text-anchor="start" fill="#53616B" font-weight="400">一般空间示意：甲、乙仅为识别符号，不代表案例建筑位置。</text>
+<rect x="28" y="483" width="242" height="138" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="149.0" y="520" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">片区结构</text>
+<text x="149.0" y="558" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">内外联系</text>
+<text x="149.0" y="589" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">整体组织</text>
+<rect x="302" y="483" width="242" height="138" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="423.0" y="520" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">建筑与院落</text>
+<text x="423.0" y="558" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">形态组合</text>
+<text x="423.0" y="589" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">实际使用</text>
+<rect x="576" y="483" width="242" height="138" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="697.0" y="520" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">街巷与通道</text>
+<text x="697.0" y="558" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">连接对象</text>
+<text x="697.0" y="589" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">开放条件</text>
+<rect x="850" y="483" width="242" height="138" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="971.0" y="520" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">场所及界面</text>
+<text x="971.0" y="558" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">承载特征</text>
+<text x="971.0" y="589" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">相邻影响</text>
+<rect x="28" y="664" width="1064" height="104" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560" y="702" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">四类载体是可交叉的观察角度，同一对象可参与多种关系</text>
+<text x="560" y="746" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">对象与位置索引连接图纸和记录；门牌、产权、使用及分析边界分别核对</text>
+<text x="28" y="817" font-family="Noto Sans CJK SC" font-size="20" text-anchor="start" fill="#53616B" font-weight="400">本图表达空间层次与关系；不同时期的历史层积另见图3-4。</text>
+</svg>

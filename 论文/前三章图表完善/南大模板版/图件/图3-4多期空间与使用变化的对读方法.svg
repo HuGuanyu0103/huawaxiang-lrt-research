@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="880" viewBox="0 0 1120 880">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#53616B"/></marker></defs>
+<rect width="1120" height="880" fill="white"/>
+<rect x="28" y="20" width="1064" height="48" rx="0" fill="#EAF0F3" stroke="#EAF0F3" stroke-width="1.7"/>
+<text x="48" y="53" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">时间轴：在同一对象与位置上比较不同阶段</text>
+<text x="320" y="118" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">阶段甲</text>
+<text x="610" y="118" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">阶段乙</text>
+<text x="900" y="118" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">现状阶段</text>
+<line x1="160" y1="136" x2="1050" y2="136" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="173" width="180" height="160" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="118" y="228" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">位置与形态</text>
+<text x="118" y="272" font-family="Noto Sans CJK SC" font-size="21" text-anchor="middle" fill="#202C34" font-weight="400">同底图、同尺度</text>
+<rect x="28" y="381" width="180" height="160" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="118" y="436" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">功能与使用</text>
+<text x="118" y="480" font-family="Noto Sans CJK SC" font-size="21" text-anchor="middle" fill="#202C34" font-weight="400">分别记录变化</text>
+<rect x="28" y="564" width="180" height="160" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="118" y="619" font-family="Noto Sans CJK SC" font-size="25" text-anchor="middle" fill="#202C34" font-weight="700">事件与材料</text>
+<text x="118" y="663" font-family="Noto Sans CJK SC" font-size="21" text-anchor="middle" fill="#202C34" font-weight="400">时点及支持范围</text>
+<rect x="222" y="173" width="196" height="160" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="247" y="202" width="58" height="93" rx="0" fill="#D2DCE1" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="310" y="202" width="82" height="36" rx="0" fill="#D2DCE1" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="334" y="246" width="58" height="48" rx="0" fill="none" stroke="#7D8A92" stroke-width="1.7" stroke-dasharray="8 6"/>
+<text x="320" y="359" font-family="Noto Sans CJK SC" font-size="21" text-anchor="middle" fill="#202C34" font-weight="400">局部状态待核</text>
+<rect x="222" y="381" width="196" height="160" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="320.0" y="418" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">使用甲</text>
+<text x="320.0" y="456" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">路径有记录</text>
+<text x="320.0" y="487" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">时段待补</text>
+<rect x="222" y="564" width="196" height="160" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="320.0" y="601" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">资料对应</text>
+<text x="320.0" y="639" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">材料甲／对象</text>
+<text x="320.0" y="670" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">记述时期待核</text>
+<rect x="512" y="173" width="196" height="160" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="537" y="202" width="58" height="93" rx="0" fill="#D2DCE1" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="600" y="202" width="82" height="36" rx="0" fill="#D2DCE1" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="623" y="246" width="59" height="48" rx="0" fill="#EAF0F3" stroke="#456475" stroke-width="1.7"/>
+<text x="610" y="359" font-family="Noto Sans CJK SC" font-size="21" text-anchor="middle" fill="#202C34" font-weight="400">新增对象有据</text>
+<rect x="512" y="381" width="196" height="160" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="610.0" y="418" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">使用乙</text>
+<text x="610.0" y="456" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">用途有变化</text>
+<text x="610.0" y="487" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">主体另核对</text>
+<rect x="512" y="564" width="196" height="160" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="610.0" y="601" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">资料对应</text>
+<text x="610.0" y="639" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">材料乙／对象</text>
+<text x="610.0" y="670" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">事件时点待核</text>
+<rect x="802" y="173" width="196" height="160" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="827" y="202" width="58" height="93" rx="0" fill="#D2DCE1" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="890" y="202" width="82" height="36" rx="0" fill="#D2DCE1" stroke="#7D8A92" stroke-width="1.7"/>
+<rect x="898" y="246" width="74" height="48" rx="0" fill="#EAF0F3" stroke="#456475" stroke-width="1.7"/>
+<text x="900" y="359" font-family="Noto Sans CJK SC" font-size="21" text-anchor="middle" fill="#202C34" font-weight="400">形态变化有据</text>
+<rect x="802" y="381" width="196" height="160" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="900.0" y="418" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">当下使用</text>
+<text x="900.0" y="456" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">形态与使用</text>
+<text x="900.0" y="487" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">分别调查</text>
+<rect x="802" y="564" width="196" height="160" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="900.0" y="601" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">资料对应</text>
+<text x="900.0" y="639" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">观察／访谈</text>
+<text x="900.0" y="670" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">调查时间记录</text>
+<text x="560" y="775" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">先识别留存、增补、改建、替换或消失，再解释可能的作用过程</text>
+<text x="560" y="813" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">图面变化与事件同时出现时，仍须用材料核查其联系和其他解释</text>
+<text x="28" y="857" font-family="Noto Sans CJK SC" font-size="20" text-anchor="start" fill="#53616B" font-weight="400">一般方法示意，不代表火瓦巷历史阶段或演变事实；虚线框表示资料待核。</text>
+</svg>

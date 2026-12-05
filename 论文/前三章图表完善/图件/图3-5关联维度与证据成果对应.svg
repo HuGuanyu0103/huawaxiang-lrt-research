@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1040" viewBox="0 0 1120 1040">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#53616B"/></marker></defs>
+<rect width="1120" height="1040" fill="white"/>
+<rect x="28" y="20" width="1064" height="48" rx="0" fill="#EAF0F3" stroke="#EAF0F3" stroke-width="1.7"/>
+<text x="48" y="53" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">三类关联分析：关系、证据与成果共同表达</text>
+<rect x="28" y="96" width="1064" height="197" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="50" y="133" font-family="Noto Sans CJK SC" font-size="26" text-anchor="start" fill="#202C34" font-weight="700">A  空间演变与背景环境</text>
+<rect x="50" y="155" width="287" height="105" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="193.5" y="192" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">空间变化</text>
+<text x="193.5" y="230" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">位置、组合及连接变化</text>
+<rect x="413" y="155" width="279" height="105" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="552.5" y="192" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">作用过程</text>
+<text x="552.5" y="230" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">时序、位置与机制证据</text>
+<rect x="767" y="155" width="297" height="105" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="915.5" y="192" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">背景变化</text>
+<text x="915.5" y="230" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">建设、制度与社会活动</text>
+<line x1="339" y1="210" x2="407" y2="210" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="766" y1="210" x2="698" y2="210" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="321" width="1064" height="206" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="50" y="359" font-family="Noto Sans CJK SC" font-size="26" text-anchor="start" fill="#202C34" font-weight="700">B  空间组织与实际使用</text>
+<rect x="50" y="383" width="287" height="106" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="193.5" y="420" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">实体与路径</text>
+<text x="193.5" y="458" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">建筑、院落、入口和界面</text>
+<rect x="413" y="383" width="279" height="106" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="552.5" y="420" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">实际联系</text>
+<text x="552.5" y="458" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">进入、穿行、停留及服务</text>
+<rect x="767" y="383" width="297" height="106" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="915.5" y="420" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="700">使用与组织条件</text>
+<text x="915.5" y="458" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">主体、时段、公私与管理</text>
+<line x1="339" y1="435" x2="407" y2="435" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="766" y1="435" x2="698" y2="435" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="555" width="1064" height="361" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="50" y="594" font-family="Noto Sans CJK SC" font-size="26" text-anchor="start" fill="#202C34" font-weight="700">C  价值、定义特征与载体：多对多对应</text>
+<text x="165" y="640" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">价值认识</text>
+<text x="555" y="640" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">具体特征</text>
+<text x="955" y="640" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">承载对象</text>
+<rect x="60" y="668" width="220" height="49" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="170" y="701" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">价值甲</text>
+<rect x="60" y="757" width="220" height="49" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="170" y="790" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">价值乙</text>
+<rect x="420" y="659" width="270" height="49" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="555" y="692" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">特征甲</text>
+<rect x="420" y="731" width="270" height="49" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="555" y="764" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">特征乙</text>
+<rect x="420" y="803" width="270" height="49" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="555" y="836" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">特征丙</text>
+<rect x="830" y="678" width="220" height="49" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="940" y="711" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">载体甲</text>
+<rect x="830" y="783" width="220" height="49" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="940" y="816" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">载体乙</text>
+<line x1="280" y1="692" x2="420" y2="683" stroke="#7D8A92" stroke-width="2"/>
+<line x1="280" y1="692" x2="420" y2="755" stroke="#7D8A92" stroke-width="2"/>
+<line x1="280" y1="781" x2="420" y2="755" stroke="#7D8A92" stroke-width="2"/>
+<line x1="280" y1="781" x2="420" y2="827" stroke="#7D8A92" stroke-width="2"/>
+<line x1="690" y1="683" x2="830" y2="702" stroke="#7D8A92" stroke-width="2"/>
+<line x1="690" y1="755" x2="830" y2="702" stroke="#7D8A92" stroke-width="2"/>
+<line x1="690" y1="755" x2="830" y2="807" stroke="#7D8A92" stroke-width="2"/>
+<line x1="690" y1="827" x2="830" y2="807" stroke="#7D8A92" stroke-width="2"/>
+<text x="560" y="888" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">每一条联系须注明证据、主体认识及不确定性；线条不表示等级或权重</text>
+<text x="560" y="967" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">共同产出：关系的位置、形成与现状作用、支持材料、冲突及待核问题</text>
+<text x="28" y="1017" font-family="Noto Sans CJK SC" font-size="20" text-anchor="start" fill="#53616B" font-weight="400">甲、乙、丙为关系表达示例，实际对应由案例证据形成。</text>
+</svg>

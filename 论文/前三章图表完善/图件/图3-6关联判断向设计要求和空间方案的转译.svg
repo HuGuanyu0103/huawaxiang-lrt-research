@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1050" viewBox="0 0 1120 1050">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#53616B"/></marker></defs>
+<rect width="1120" height="1050" fill="white"/>
+<rect x="28" y="20" width="1064" height="48" rx="0" fill="#EAF0F3" stroke="#EAF0F3" stroke-width="1.7"/>
+<text x="48" y="53" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">从关联认识与当代任务形成设计要求</text>
+<rect x="28" y="101" width="330" height="141" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="193.0" y="138" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">关联判断</text>
+<text x="193.0" y="176" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">形成与当下作用</text>
+<text x="193.0" y="207" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">价值及承载特征</text>
+<rect x="395" y="101" width="330" height="141" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560.0" y="138" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">现实需求</text>
+<text x="560.0" y="176" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">使用问题与改善任务</text>
+<text x="560.0" y="207" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">相关主体的具体需要</text>
+<rect x="762" y="101" width="330" height="141" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="927.0" y="138" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">规定与技术条件</text>
+<text x="927.0" y="176" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">适用保护限制</text>
+<text x="927.0" y="207" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">必要技术与实施前提</text>
+<polyline points="193,244 193,281 560,281 560,310" fill="none" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="560,244 560,281 560,281 560,310" fill="none" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="927,244 927,281 560,281 560,310" fill="none" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="118" y="315" width="884" height="105" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560.0" y="352" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">更新目标</text>
+<text x="560.0" y="390" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">说明需要延续或改善的具体对象、关系及预期结果</text>
+<line x1="560" y1="422" x2="560" y2="444" stroke="#7D8A92" stroke-width="2"/>
+<polyline points="560,444 193,444 193,455" fill="none" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="560,444 560,444 560,455" fill="none" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="560,444 927,444 927,455" fill="none" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="459" width="330" height="139" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="193.0" y="496" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">原物及位置条件</text>
+<text x="193.0" y="534" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">实体、材料、位置</text>
+<text x="193.0" y="565" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">重要空间组合</text>
+<rect x="395" y="459" width="330" height="139" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560.0" y="496" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">空间性能条件</text>
+<text x="560.0" y="534" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">通达、尺度、围合</text>
+<text x="560.0" y="565" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">环境及公私分隔</text>
+<rect x="762" y="459" width="330" height="139" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="927.0" y="496" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">组织条件</text>
+<text x="927.0" y="534" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">主体、时段与进入</text>
+<text x="927.0" y="565" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">协商及维护安排</text>
+<text x="560" y="637" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">同一目标可依赖多类条件，同一条件也可支持多个目标</text>
+<line x1="560" y1="644" x2="560" y2="676" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="118" y="681" width="884" height="123" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560.0" y="718" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">可落图的设计要求</text>
+<text x="560.0" y="756" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">作用对象／依据与目标／要求内容／必要前提／检查方式</text>
+<text x="560.0" y="787" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">已确认限制与待核假设分别标明；为可替代的实现方式保留比较空间</text>
+<line x1="560" y1="806" x2="560" y2="838" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="118" y="843" width="884" height="117" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560.0" y="880" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">空间回应及核对</text>
+<text x="560.0" y="918" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">片区总图、平剖面、体量和界面对应要求索引</text>
+<text x="560.0" y="949" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">一个要求可由多处回应实现；一个动作须核对多项要求及相邻影响</text>
+<polyline points="1004,900 1080,900 1080,735 1004,735" fill="none" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="8 6"/>
+<text x="28" y="1027" font-family="Noto Sans CJK SC" font-size="20" text-anchor="start" fill="#53616B" font-weight="400">虚线表示设计推演返回要求复核；实际条件及尺度由案例资料和适用要求确定。</text>
+</svg>
