@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="705" viewBox="0 0 1120 705">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#53616B"/></marker></defs>
+<rect width="1120" height="705" fill="white"/>
+<rect x="28" y="20" width="1064" height="48" rx="0" fill="#EAF0F3" stroke="#EAF0F3" stroke-width="1.7"/>
+<text x="48" y="53" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">文献综述围绕三个连续问题组织</text>
+<rect x="28" y="104" width="330" height="195" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="193.0" y="141" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">层积认知</text>
+<text x="193.0" y="179" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">历史环境如何形成与变化？</text>
+<text x="193.0" y="210" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">HUL与整体、动态认识</text>
+<text x="193.0" y="241" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">锚固—层积与阶段比较</text>
+<rect x="395" y="104" width="330" height="195" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560.0" y="141" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">关联分析</text>
+<text x="560.0" y="179" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">空间、使用、价值如何联系？</text>
+<text x="560.0" y="210" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">形态、地块及产权使用</text>
+<text x="560.0" y="241" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">价值、载体及主体认知</text>
+<rect x="762" y="104" width="330" height="195" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="927.0" y="141" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">设计转译</text>
+<text x="927.0" y="179" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">分析如何进入空间行动？</text>
+<text x="927.0" y="210" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">价值延续与现实更新目标</text>
+<text x="927.0" y="241" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">空间要求、方案及影响</text>
+<line x1="360" y1="198" x2="389" y2="198" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="727" y1="198" x2="756" y2="198" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="193" y="342" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">对应2.2节</text>
+<text x="560" y="342" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">对应2.3节</text>
+<text x="927" y="342" font-family="Noto Sans CJK SC" font-size="23" text-anchor="middle" fill="#202C34" font-weight="400">对应2.4节</text>
+<rect x="28" y="383" width="1064" height="113" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560" y="420" font-family="Noto Sans CJK SC" font-size="27" text-anchor="middle" fill="#202C34" font-weight="700">跨环节比较：对象—资料—判断—行动—适用条件</text>
+<text x="560" y="463" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="400">在共同更新任务中比较研究贡献、衔接方式及地方应用条件</text>
+<line x1="193" y1="353" x2="193" y2="380" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="560" y1="353" x2="560" y2="380" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="927" y1="353" x2="927" y2="380" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="560" y1="498" x2="560" y2="534" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="162" y="539" width="796" height="103" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560.0" y="576" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">本文方法建构的入口</text>
+<text x="560.0" y="614" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">以共同对象与证据联系关联判断、设计要求和方案取舍</text>
+<text x="28" y="682" font-family="Noto Sans CJK SC" font-size="20" text-anchor="start" fill="#53616B" font-weight="400">综述组织依据本章既有文献；图中位置表示讨论重点，同一研究可跨越多个环节。</text>
+</svg>

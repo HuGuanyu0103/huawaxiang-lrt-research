@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#53616B"/></marker></defs>
+<rect width="1120" height="650" fill="white"/>
+<rect x="28" y="20" width="1064" height="48" rx="0" fill="#EAF0F3" stroke="#EAF0F3" stroke-width="1.7"/>
+<text x="48" y="53" font-family="Noto Sans CJK SC" font-size="24" text-anchor="start" fill="#202C34" font-weight="700">认识基础、研究对象与方法任务</text>
+<rect x="28" y="97" width="290" height="150" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="173.0" y="134" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">层积视角</text>
+<text x="173.0" y="172" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">历史状态与变化</text>
+<text x="173.0" y="203" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">空间、使用和意义的累积</text>
+<rect x="415" y="97" width="677" height="150" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="753.5" y="134" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">零散历史地段</text>
+<text x="753.5" y="172" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">历史线索跨建筑、院落、街巷与使用场所留存</text>
+<text x="753.5" y="203" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">研究范围依据实际关系与更新任务确定</text>
+<line x1="320" y1="172" x2="408" y2="172" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="560" y="291" font-family="Noto Sans CJK SC" font-size="29" text-anchor="middle" fill="#202C34" font-weight="700">关联分析与设计转译</text>
+<rect x="28" y="324" width="320" height="166" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="188.0" y="361" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">关联分析</text>
+<text x="188.0" y="399" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">解释形成过程与当前作用</text>
+<text x="188.0" y="430" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">联系空间、使用及价值</text>
+<text x="188.0" y="461" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">形成关系判断与依据</text>
+<rect x="400" y="324" width="292" height="166" rx="0" fill="#EAF0F3" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="546.0" y="361" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">目标与条件</text>
+<text x="546.0" y="399" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">延续价值、改善使用</text>
+<text x="546.0" y="430" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">辨认必要条件与冲突</text>
+<text x="546.0" y="461" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">形成设计要求</text>
+<rect x="744" y="324" width="348" height="166" rx="0" fill="#F4F5F5" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="918.0" y="361" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="700">设计转译</text>
+<text x="918.0" y="399" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">整体方案与必要局部深化</text>
+<text x="918.0" y="430" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">比较空间回应与相邻影响</text>
+<text x="918.0" y="461" font-family="Noto Sans CJK SC" font-size="22" text-anchor="middle" fill="#202C34" font-weight="400">记录取舍及修订依据</text>
+<line x1="350" y1="408" x2="393" y2="408" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="694" y1="408" x2="737" y2="408" stroke="#7D8A92" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="28" y="539" width="1064" height="55" rx="0" fill="white" stroke="#7D8A92" stroke-width="1.7"/>
+<text x="560" y="575" font-family="Noto Sans CJK SC" font-size="24" text-anchor="middle" fill="#202C34" font-weight="400">应用与检视：片区整体更新 → 关键决定及图纸回应 → 方法作用与适用条件</text>
+<text x="28" y="627" font-family="Noto Sans CJK SC" font-size="20" text-anchor="start" fill="#53616B" font-weight="400">图示表达研究定位；案例范围与空间事实由项目资料确定。</text>
+</svg>

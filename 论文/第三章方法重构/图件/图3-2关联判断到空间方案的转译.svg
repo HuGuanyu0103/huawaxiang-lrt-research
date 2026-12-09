@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="980" viewBox="0 0 1300 980">
+<rect width="1300" height="980" fill="white"/>
+<text x="650" y="48" font-family="Noto Sans CJK SC" font-size="30" fill="#111111" text-anchor="middle" font-weight="bold">关联判断与现实需求共同进入设计</text>
+<rect x="55" y="94" width="365" height="112" fill="#F4F4F4" stroke="#555555" stroke-width="1.5"/>
+<text x="237.5" y="126" font-family="Noto Sans CJK SC" font-size="26" fill="#111111" text-anchor="middle" font-weight="bold">关联认识</text>
+<text x="237.5" y="160" font-family="Noto Sans CJK SC" font-size="21" fill="#111111" text-anchor="middle">历史形成、当前作用</text>
+<text x="237.5" y="188" font-family="Noto Sans CJK SC" font-size="21" fill="#111111" text-anchor="middle">价值及其承载特征</text>
+<rect x="460" y="94" width="365" height="112" fill="#F4F4F4" stroke="#555555" stroke-width="1.5"/>
+<text x="642.5" y="126" font-family="Noto Sans CJK SC" font-size="26" fill="#111111" text-anchor="middle" font-weight="bold">现实需求</text>
+<text x="642.5" y="160" font-family="Noto Sans CJK SC" font-size="21" fill="#111111" text-anchor="middle">使用问题、改善任务</text>
+<text x="642.5" y="188" font-family="Noto Sans CJK SC" font-size="21" fill="#111111" text-anchor="middle">相关主体的具体需要</text>
+<rect x="865" y="94" width="380" height="112" fill="#F4F4F4" stroke="#555555" stroke-width="1.5"/>
+<text x="1055.0" y="126" font-family="Noto Sans CJK SC" font-size="26" fill="#111111" text-anchor="middle" font-weight="bold">规定与技术条件</text>
+<text x="1055.0" y="160" font-family="Noto Sans CJK SC" font-size="21" fill="#111111" text-anchor="middle">已确认的保护限制</text>
+<text x="1055.0" y="188" font-family="Noto Sans CJK SC" font-size="21" fill="#111111" text-anchor="middle">必要技术与实施前提</text>
+<line x1="237" y1="206" x2="237" y2="238" stroke="#555555" stroke-width="2"/>
+<polygon points="231,237 243,237 237,247" fill="#555555"/>
+<line x1="642" y1="206" x2="642" y2="238" stroke="#555555" stroke-width="2"/>
+<polygon points="636,237 648,237 642,247" fill="#555555"/>
+<line x1="1055" y1="206" x2="1055" y2="238" stroke="#555555" stroke-width="2"/>
+<polygon points="1049,237 1061,237 1055,247" fill="#555555"/>
+<rect x="55" y="247" width="1190" height="90" fill="white" stroke="#555555" stroke-width="1.5"/>
+<text x="650" y="284" font-family="Noto Sans CJK SC" font-size="27" fill="#111111" text-anchor="middle" font-weight="bold">片区更新目标</text>
+<text x="650" y="316" font-family="Noto Sans CJK SC" font-size="23" fill="#111111" text-anchor="middle">明确延续什么、改善什么，以及目标之间需要协调的关系</text>
+<line x1="650" y1="337" x2="650" y2="366" stroke="#555555" stroke-width="2"/>
+<polygon points="644,365 656,365 650,375" fill="#555555"/>
+<rect x="160" y="375" width="980" height="107" fill="#F4F4F4" stroke="#555555" stroke-width="1.5"/>
+<text x="650" y="410" font-family="Noto Sans CJK SC" font-size="27" fill="#111111" text-anchor="middle" font-weight="bold">目标成立的必要条件</text>
+<text x="650" y="445" font-family="Noto Sans CJK SC" font-size="24" fill="#111111" text-anchor="middle">原物及位置　／　空间性能　／　组织条件</text>
+<text x="650" y="473" font-family="Noto Sans CJK SC" font-size="20" fill="#111111" text-anchor="middle">区分已确认条件与尚待核实的前提</text>
+<line x1="650" y1="482" x2="650" y2="511" stroke="#555555" stroke-width="2"/>
+<polygon points="644,510 656,510 650,520" fill="#555555"/>
+<rect x="160" y="520" width="980" height="104" fill="white" stroke="#555555" stroke-width="1.5"/>
+<text x="650" y="554" font-family="Noto Sans CJK SC" font-size="27" fill="#111111" text-anchor="middle" font-weight="bold">片区设计要求</text>
+<text x="650" y="589" font-family="Noto Sans CJK SC" font-size="24" fill="#111111" text-anchor="middle">作用对象　＋　目标　＋　条件　＋　检查方式</text>
+<text x="650" y="615" font-family="Noto Sans CJK SC" font-size="20" fill="#111111" text-anchor="middle">图示与文字相互定位，保留可以比较的实现方式</text>
+<line x1="650" y1="624" x2="650" y2="653" stroke="#555555" stroke-width="2"/>
+<polygon points="644,652 656,652 650,662" fill="#555555"/>
+<rect x="55" y="662" width="1190" height="119" fill="#F4F4F4" stroke="#555555" stroke-width="1.5"/>
+<text x="650" y="697" font-family="Noto Sans CJK SC" font-size="27" fill="#111111" text-anchor="middle" font-weight="bold">空间方案与关键取舍</text>
+<text x="650" y="734" font-family="Noto Sans CJK SC" font-size="23" fill="#111111" text-anchor="middle">整体布局、功能与通行、新旧关系、必要的建筑深化</text>
+<text x="650" y="766" font-family="Noto Sans CJK SC" font-size="22" fill="#111111" text-anchor="middle">共同条件下比较备选，检查局部改变对片区的影响</text>
+<line x1="650" y1="781" x2="650" y2="810" stroke="#555555" stroke-width="2"/>
+<polygon points="644,809 656,809 650,819" fill="#555555"/>
+<rect x="160" y="819" width="980" height="77" fill="white" stroke="#555555" stroke-width="1.5"/>
+<text x="650" y="850" font-family="Noto Sans CJK SC" font-size="26" fill="#111111" text-anchor="middle" font-weight="bold">确定回应与修订依据</text>
+<text x="650" y="881" font-family="Noto Sans CJK SC" font-size="22" fill="#111111" text-anchor="middle">保留关键版本、选择理由及待落实事项</text>
+<polyline points="1140,857 1270,857 1270,428 1140,428" fill="none" stroke="#555555" stroke-width="2" stroke-dasharray="7 5"/>
+<polygon points="1150,422 1150,434 1140,428" fill="#555555"/>
+<text x="650" y="946" font-family="Noto Sans CJK SC" font-size="22" fill="#111111" text-anchor="middle">图示为一般工作过程；具体条件和设计结论由案例资料与方案推演形成</text>
+</svg>
